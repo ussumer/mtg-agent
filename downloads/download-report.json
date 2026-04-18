@@ -1,0 +1,111 @@
+[
+  {
+    "name": "ラプセイン",
+    "downloaded": 0,
+    "status": "not_found"
+  },
+  {
+    "name": "純真なる水木の精霊",
+    "downloaded": 0,
+    "status": "not_found"
+  },
+  {
+    "name": "自然の導き手・アリア",
+    "downloaded": 15,
+    "status": "ok",
+    "mode": "fuzzy"
+  },
+  {
+    "name": "妖精の弓使い",
+    "downloaded": 3,
+    "status": "ok",
+    "mode": "exact"
+  },
+  {
+    "name": "時空の剣士・アマツ",
+    "downloaded": 9,
+    "status": "ok",
+    "mode": "fuzzy"
+  },
+  {
+    "name": "フェアリーサークル",
+    "downloaded": 6,
+    "status": "ok",
+    "mode": "exact"
+  },
+  {
+    "name": "瘴気を纏う妖精姫・アリア",
+    "downloaded": 15,
+    "status": "ok",
+    "mode": "fuzzy"
+  },
+  {
+    "name": "浮遊する意志・スピネ",
+    "downloaded": 13,
+    "status": "ok",
+    "mode": "fuzzy"
+  },
+  {
+    "name": "クイーン・シンシア",
+    "downloaded": 3,
+    "status": "ok",
+    "mode": "fuzzy"
+  },
+  {
+    "name": "フェアリーテイマー・アマツ",
+    "downloaded": 11,
+    "status": "ok",
+    "mode": "fuzzy"
+  },
+  {
+    "name": "薫風の天宮・バックベアード",
+    "downloaded": 0,
+    "status": "not_found"
+  },
+  {
+    "name": "森の妖精",
+    "downloaded": 0,
+    "status": "not_found"
+  },
+  {
+    "name": "交わる決意",
+    "downloaded": 0,
+    "status": "not_found"
+  },
+  {
+    "name": "フェアリーウィスプ",
+    "downloaded": 11,
+    "status": "ok",
+    "mode": "exact"
+  },
+  {
+    "name": "ティターニアの妖精郷",
+    "downloaded": 2,
+    "status": "ok",
+    "mode": "exact"
+  },
+  {
+    "name": "フェアリー",
+    "downloaded": 2,
+    "status": "ok",
+    "mode": "exact"
+  },
+  {
+    "name": "フェアリーダンサー",
+    "downloaded": 3,
+    "status": "ok",
+    "mode": "includes"
+  },
+  {
+    "name": "自然の導き",
+    "downloaded": 5,
+    "status": "ok",
+    "mode": "exact"
+  },
+  {
+    "name": "ワンダーツリー",
+    "downloaded": 2,
+    "status": "ok",
+    "mode": "exact"
+  }
+]

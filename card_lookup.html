@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SVE 双语查卡</title>
+  <link rel="stylesheet" href="card_lookup.css" />
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <h1>SVE 双语查卡</h1>
+      <p>先选择卡包，再输入 cardno 中 "-" 后面的数字。</p>
+    </header>
+
+    <section id="step-expansion" class="panel">
+      <h2>第一步：选择 Expansion</h2>
+      <label for="expansion-select">Expansion</label>
+      <select id="expansion-select">
+        <option value="">请选择</option>
+        <option value="EBD01">EBD01</option>
+        <option value="EBD02">EBD02</option>
+        <option value="EBD03">EBD03</option>
+        <option value="EBD04">EBD04</option>
+      </select>
+      <button id="to-search" disabled>下一步</button>
+    </section>
+
+    <section id="step-search" class="panel hidden">
+      <h2>第二步：输入卡号后缀</h2>
+      <p id="selected-expansion" class="hint"></p>
+      <label for="cardno-suffix">例如输入 1、001、12</label>
+      <div class="search-row">
+        <input id="cardno-suffix" type="text" inputmode="numeric" placeholder="输入数字后缀" />
+        <button id="search-btn">查询</button>
+        <button id="back-btn" class="secondary">返回上一步</button>
+      </div>
+      <p id="search-message" class="hint"></p>
+    </section>
+
+    <section id="result" class="panel hidden">
+      <h2 id="result-cardno"></h2>
+      <div class="result-grid">
+        <div class="image-wrap">
+          <img id="card-image" alt="卡图" />
+        </div>
+        <div class="content-wrap">
+          <div class="name-block">
+            <h3>卡名（双语）</h3>
+            <p><strong>中文：</strong><span id="name-zh"></span></p>
+            <p><strong>日文：</strong><span id="name-ja"></span></p>
+          </div>
+          <div class="effect-block">
+            <h3>卡面效果（双语）</h3>
+            <p><strong>中文：</strong></p>
+            <pre id="effect-zh"></pre>
+            <p><strong>日文：</strong></p>
+            <pre id="effect-ja"></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="card_lookup.js"></script>
+</body>
+</html>
