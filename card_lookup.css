@@ -1,11 +1,12 @@
 :root {
-  --bg: #f8f4ea;
-  --panel: #fffdf7;
-  --ink: #241f17;
-  --muted: #6b6253;
-  --line: #e5dcc9;
-  --accent: #916f2a;
-  --accent-2: #1f5a55;
+  --bg: #f4f6f8;
+  --panel: #ffffff;
+  --ink: #172027;
+  --muted: #5c6873;
+  --line: #d8e0e7;
+  --accent: #0f6f6a;
+  --accent-2: #34495e;
+  --danger: #b42336;
 }
 
 * {
@@ -14,12 +15,9 @@
 
 body {
   margin: 0;
-  font-family: "Noto Serif SC", "Source Han Serif SC", "Microsoft YaHei", serif;
+  font-family: "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif;
   color: var(--ink);
-  background:
-    radial-gradient(circle at 12% 20%, #f3e7c8 0%, transparent 30%),
-    radial-gradient(circle at 88% 14%, #e3f0e4 0%, transparent 26%),
-    linear-gradient(180deg, #fefbf3 0%, var(--bg) 55%, #f2ebdc 100%);
+  background: var(--bg);
 }
 
 .app {
@@ -29,12 +27,16 @@ body {
 }
 
 .hero {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
   margin-bottom: 18px;
 }
 
 .hero h1 {
   margin: 0;
-  letter-spacing: 0.04em;
+  letter-spacing: 0;
 }
 
 .hero p {
@@ -45,10 +47,10 @@ body {
 .panel {
   background: var(--panel);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 8px;
   padding: 16px;
   margin-bottom: 14px;
-  box-shadow: 0 6px 20px rgba(32, 28, 20, 0.08);
+  box-shadow: 0 8px 18px rgba(23, 32, 39, 0.06);
 }
 
 .hidden {
@@ -71,7 +73,7 @@ select,
 input {
   width: 100%;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 10px 12px;
   background: #fff;
 }
@@ -79,7 +81,7 @@ input {
 button {
   margin-top: 12px;
   border: 0;
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 10px 16px;
   background: var(--accent);
   color: #fff;
@@ -93,6 +95,18 @@ button[disabled] {
 
 button.secondary {
   background: var(--accent-2);
+}
+
+.doc-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+
+button.compact {
+  margin-top: 0;
+  white-space: nowrap;
 }
 
 .search-row {
@@ -115,7 +129,7 @@ button.secondary {
 
 .image-wrap img {
   width: 100%;
-  border-radius: 10px;
+  border-radius: 8px;
   border: 1px solid var(--line);
 }
 
@@ -128,15 +142,90 @@ pre {
   margin: 6px 0 14px;
   white-space: pre-wrap;
   word-break: break-word;
-  font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  font-family: "Noto Sans SC", "Microsoft YaHei", Arial, sans-serif;
   line-height: 1.5;
   background: #fff;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 8px;
   padding: 10px;
 }
 
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: rgba(15, 23, 32, 0.42);
+}
+
+.modal.hidden {
+  display: none;
+}
+
+.modal-surface {
+  width: min(920px, 100%);
+  max-height: min(780px, 90vh);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: 0 24px 60px rgba(15, 23, 32, 0.24);
+  overflow: hidden;
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--line);
+}
+
+.modal-head h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.icon-button {
+  width: 34px;
+  height: 34px;
+  margin: 0;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1;
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+.doc-content {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  max-height: calc(90vh - 64px);
+  overflow: auto;
+  background: #fbfcfd;
+  font-size: 14px;
+}
+
 @media (max-width: 860px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .doc-actions {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .doc-actions button {
+    flex: 1;
+  }
+
   .result-grid {
     grid-template-columns: 1fr;
   }

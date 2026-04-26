@@ -6,6 +6,7 @@
 - 展示双语卡名（日文/中文）
 - 展示卡图
 - 展示双语卡面效果（日文/中文）
+- 内置 SVE 中文术语表与规则速查
 - 通过脚本自动抓取 EBD01~EBD04 卡图与文本并生成本地数据
 
 ---
@@ -18,6 +19,12 @@
 ├─ card_lookup.css                 # 前端样式
 ├─ card_lookup.js                  # 前端逻辑
 ├─ sve_search.js                   # 数据抓取与翻译脚本
+├─ sve_zh_overrides.js             # 人工校订的中文卡名/卡面译文
+├─ scripts/
+│  └─ apply_zh_overrides.js        # 将人工校订译文同步到 JSON/CSV/Markdown
+├─ docs/
+│  ├─ sve-terminology.md           # SVE 中文术语表
+│  └─ sve-rules.md                 # SVE 规则速查
 └─ downloads/
    └─ ebd-full/
       ├─ EBD01/                    # 卡图
@@ -48,6 +55,19 @@ node sve_search.js
 - `downloads/ebd-full/ebd_cards_zh.csv`
 - `downloads/ebd-full/download-summary.json`
 
+如果只需要把已校订的中文译文重新同步到现有数据：
+
+```bash
+node scripts/apply_zh_overrides.js
+```
+
+该命令会更新：
+
+- `downloads/ebd-full/ebd_cards_zh.json`
+- `downloads/ebd-full/ebd_cards_zh.csv`
+- `downloads/ebd-full/EBD01_卡效果_纯中文.md` ~ `EBD04_卡效果_纯中文.md`
+- `downloads/ebd-full/translation-cache.json`
+
 ### 2. 启动前端
 
 这是纯静态页面，建议用本地静态服务器打开（不要直接双击 html）。
@@ -71,6 +91,7 @@ npx serve -l 5173 .
    - 双语卡名
    - 卡图
    - 双语效果文本
+   - 顶部按钮可查看术语表和规则速查
 
 ---
 

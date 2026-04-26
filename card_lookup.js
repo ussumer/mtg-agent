@@ -1,4 +1,14 @@
 const DATA_PATH = "downloads/ebd-full/ebd_cards_zh.json";
+const DOCS = {
+  terminology: {
+    title: "SVE 中文术语表",
+    path: "docs/sve-terminology.md"
+  },
+  rules: {
+    title: "SVE 规则速查",
+    path: "docs/sve-rules.md"
+  }
+};
 
 const ui = {
   stepExpansion: document.getElementById("step-expansion"),
@@ -16,12 +26,18 @@ const ui = {
   nameZh: document.getElementById("name-zh"),
   nameJa: document.getElementById("name-ja"),
   effectZh: document.getElementById("effect-zh"),
-  effectJa: document.getElementById("effect-ja")
+  effectJa: document.getElementById("effect-ja"),
+  docModal: document.getElementById("doc-modal"),
+  docTitle: document.getElementById("doc-title"),
+  docContent: document.getElementById("doc-content"),
+  docClose: document.getElementById("doc-close"),
+  docButtons: document.querySelectorAll("[data-doc]")
 };
 
 const state = {
   rows: [],
-  selectedExpansion: ""
+  selectedExpansion: "",
+  docs: new Map()
 };
 
 function normalizeNumericSuffix(input) {
@@ -57,6 +73,31 @@ function renderResult(card) {
   ui.nameJa.textContent = card.jpName || "-";
   ui.effectZh.textContent = card.effectZh || "(无文本)";
   ui.effectJa.textContent = card.effectJa || "(テキストなし)";
+}
+
+function closeDocModal() {
+  ui.docModal.classList.add("hidden");
+  ui.docContent.textContent = "";
+}
+
+async function openDocModal(docKey) {
+  const doc = DOCS[docKey];
+  if (!doc) return;
+
+  ui.docTitle.textContent = doc.title;
+  ui.docContent.textContent = "读取中...";
+  ui.docModal.classList.remove("hidden");
+
+  try {
+    if (!state.docs.has(docKey)) {
+      const res = await fetch(doc.path, { cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      state.docs.set(docKey, await res.text());
+    }
+    ui.docContent.textContent = state.docs.get(docKey);
+  } catch (error) {
+    ui.docContent.textContent = `读取失败: ${error.message}`;
+  }
 }
 
 function findCard(expansion, suffixInput) {
@@ -114,6 +155,20 @@ function bindEvents() {
   ui.cardnoSuffix.addEventListener("keydown", (e) => {
     if (e.key === "Enter") {
       ui.searchBtn.click();
+    }
+  });
+
+  ui.docButtons.forEach((button) => {
+    button.addEventListener("click", () => openDocModal(button.dataset.doc));
+  });
+
+  ui.docClose.addEventListener("click", closeDocModal);
+  ui.docModal.addEventListener("click", (e) => {
+    if (e.target === ui.docModal) closeDocModal();
+  });
+  window.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !ui.docModal.classList.contains("hidden")) {
+      closeDocModal();
     }
   });
 }

@@ -5,6 +5,7 @@
 
 const fs = require("node:fs/promises");
 const path = require("node:path");
+const { CURATED_NAME_OVERRIDES, CURATED_EFFECT_OVERRIDES } = require("./sve_zh_overrides");
 
 const SITE_ORIGIN = "https://shadowverse-evolve.com";
 const OUTPUT_DIR = path.join(__dirname, "downloads", "ebd-full");
@@ -59,7 +60,8 @@ const NAME_OVERRIDES = {
   "薫交の天宮・バックウッド": "薰交天宫·巴克伍德",
   "重なり合う決意": "交织的决心",
   "自然の導き": "大自然的导引",
-  "ティターニアの妖精郷": "提泰妮娅的妖精乡"
+  "ティターニアの妖精郷": "提泰妮娅的妖精乡",
+  ...CURATED_NAME_OVERRIDES
 };
 
 function sanitizeFileName(value) {
@@ -471,7 +473,8 @@ async function main() {
       const { zh, source } = await translateJaToZh(card.jpName, translationCache);
       const { effectJa, detailUrl } = await fetchCardDetailEffect(expansion.code, card.cardno);
       const effectTranslated = await translateEffectJaToZh(effectJa, translationCache);
-      const effectZhPolished = polishEffectZh(effectJa, effectTranslated.zh);
+      const curatedEffectZh = CURATED_EFFECT_OVERRIDES[card.cardno];
+      const effectZhPolished = curatedEffectZh || polishEffectZh(effectJa, effectTranslated.zh);
       if (effectJa) {
         effectCount += 1;
       }
@@ -483,9 +486,9 @@ async function main() {
         zhName: zh,
         nameTranslationSource: source,
         effectJa,
-        effectZhRaw: effectTranslated.zh,
+        effectZhRaw: curatedEffectZh || effectTranslated.zh,
         effectZh: effectZhPolished,
-        effectTranslationSource: effectTranslated.source,
+        effectTranslationSource: curatedEffectZh ? "curated" : effectTranslated.source,
         detailUrl,
         imagePath: relativePath,
         imageUrl: card.imageUrl
