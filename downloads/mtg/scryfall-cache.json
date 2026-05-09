@@ -1,0 +1,2462 @@
+{
+  "deck:Amulet of Vigor": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/wwk/121/amulet-of-vigor?utm_source=api",
+    "sourceSet": "lcc",
+    "sourceCollectorNumber": "103",
+    "english": {
+      "name": "Amulet of Vigor",
+      "typeLine": "Artifact",
+      "text": "Whenever a permanent you control enters tapped, untap it."
+    },
+    "zh": {
+      "name": "活力护身符",
+      "typeLine": "神器",
+      "text": "每当一个永久物在你的操控下横置进战场时，将它重置。"
+    }
+  },
+  "deck:Arboreal Grazer": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/tdc/245/arboreal-grazer?utm_source=api",
+    "sourceSet": "rvr",
+    "sourceCollectorNumber": "343",
+    "english": {
+      "name": "Arboreal Grazer",
+      "typeLine": "Creature — Sloth Beast",
+      "text": "Reach\nWhen this creature enters, you may put a land card from your hand onto the battlefield tapped."
+    },
+    "zh": {
+      "name": "树栖食草兽",
+      "typeLine": "生物 — 野兽",
+      "text": "延势\n当树栖食草兽进战场时，你可以将一张地牌从你手上横置放进战场。"
+    }
+  },
+  "deck:Bojuka Bog": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/soc/363/bojuka-bog?utm_source=api",
+    "sourceSet": "otc",
+    "sourceCollectorNumber": "273",
+    "english": {
+      "name": "Bojuka Bog",
+      "typeLine": "Land",
+      "text": "This land enters tapped.\nWhen this land enters, exile target player's graveyard.\n{T}: Add {B}."
+    },
+    "zh": {
+      "name": "泊卒卡腐沼",
+      "typeLine": "地",
+      "text": "泊卒卡腐沼须横置进战场。\n当泊卒卡腐沼进战场时，放逐目标牌手的坟墓场。\n{T}：加{B}。"
+    }
+  },
+  "deck:Boseiju, Who Endures": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/neo/266/boseiju-who-endures?utm_source=api",
+    "sourceSet": "neo",
+    "sourceCollectorNumber": "501",
+    "english": {
+      "name": "Boseiju, Who Endures",
+      "typeLine": "Legendary Land",
+      "text": "{T}: Add {G}.\nChannel — {1}{G}, Discard this card: Destroy target artifact, enchantment, or nonbasic land an opponent controls. That player may search their library for a land card with a basic land type, put it onto the battlefield, then shuffle. This ability costs {1} less to activate for each legendary creature you control."
+    },
+    "zh": {
+      "name": "历祚母圣树",
+      "typeLine": "传奇地",
+      "text": "{T}：加{G}。\n魂力～{1}{G}，弃掉历祚母圣树：消灭目标由对手操控的神器，结界或非基本地。该牌手可以从其牌库中搜寻一张具基本地类别的地牌，将之放进战场，然后洗牌。你每操控一个传奇生物，此异能便减少{1}来起动。"
+    }
+  },
+  "deck:Collector Ouphe": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh1/158/collector-ouphe?utm_source=api",
+    "sourceSet": "mh1",
+    "sourceCollectorNumber": "158",
+    "english": {
+      "name": "Collector Ouphe",
+      "typeLine": "Creature — Ouphe",
+      "text": "Activated abilities of artifacts can't be activated."
+    },
+    "zh": {
+      "name": "集宝奥夫",
+      "typeLine": "生物 ～奥夫",
+      "text": "神器的起动式异能都不能起动。"
+    }
+  },
+  "deck:Crumbling Vestige": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/ogw/170/crumbling-vestige?utm_source=api",
+    "sourceSet": "ogw",
+    "sourceCollectorNumber": "170",
+    "english": {
+      "name": "Crumbling Vestige",
+      "typeLine": "Land",
+      "text": "This land enters tapped.\nWhen this land enters, add one mana of any color.\n{T}: Add {C}. ({C} represents colorless mana.)"
+    },
+    "zh": {
+      "name": "崩坏残骸",
+      "typeLine": "地",
+      "text": "崩坏残骸须横置进战场。\n当崩坏残骸进战场时，加一点任意颜色的法术力到你的法术力池中。\n{T}：加{C}到你的法术力池中。（{C}代表无色法术力。）"
+    }
+  },
+  "deck:Cultivator Colossus": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/inr/190/cultivator-colossus?utm_source=api",
+    "sourceSet": "vow",
+    "sourceCollectorNumber": "195",
+    "english": {
+      "name": "Cultivator Colossus",
+      "typeLine": "Creature — Plant Beast",
+      "text": "Trample\nCultivator Colossus's power and toughness are each equal to the number of lands you control.\nWhen this creature enters, you may put a land card from your hand onto the battlefield tapped. If you do, draw a card and repeat this process."
+    },
+    "zh": {
+      "name": "培护巨像",
+      "typeLine": "生物 — 植物／野兽",
+      "text": "践踏\n培护巨像的力量和防御力各等同于由你操控的地数量。\n当培护巨像进战场时，你可以将一张地牌从你手上横置放进战场。若你如此作，则抓一张牌并重复此流程。"
+    }
+  },
+  "deck:Dismember": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mm2/79/dismember?utm_source=api",
+    "sourceSet": "tsr",
+    "sourceCollectorNumber": "322",
+    "english": {
+      "name": "Dismember",
+      "typeLine": "Instant",
+      "text": "({B/P} can be paid with either {B} or 2 life.)\nTarget creature gets -5/-5 until end of turn."
+    },
+    "zh": {
+      "name": "肢解",
+      "typeLine": "瞬间",
+      "text": "（{B/P}可用{B}或2点生命来支付。）\n目标生物得-5/-5直到回合结束。"
+    }
+  },
+  "deck:Dryad Arbor": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/dsc/273/dryad-arbor?utm_source=api",
+    "sourceSet": "tsr",
+    "sourceCollectorNumber": "277",
+    "english": {
+      "name": "Dryad Arbor",
+      "typeLine": "Land Creature — Forest Dryad",
+      "text": "(This land isn't a spell, it's affected by summoning sickness, and it has \"{T}: Add {G}.\")"
+    },
+    "zh": {
+      "name": "树灵乔木",
+      "typeLine": "地生物 ～树林／树灵",
+      "text": "（树灵乔木不是咒语，会受召唤失调影响，且具有「{T}：加{G}。」）"
+    }
+  },
+  "deck:Dryad of the Ilysian Grove": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/cmm/891/dryad-of-the-ilysian-grove?utm_source=api",
+    "sourceSet": "thb",
+    "sourceCollectorNumber": "169",
+    "english": {
+      "name": "Dryad of the Ilysian Grove",
+      "typeLine": "Enchantment Creature — Nymph Dryad",
+      "text": "You may play an additional land on each of your turns.\nLands you control are every basic land type in addition to their other types."
+    },
+    "zh": {
+      "name": "依吕夏林地树灵",
+      "typeLine": "结界生物 ～宁芙",
+      "text": "你在自己的每个回合中可以额外使用一个地。\n由你操控的地均额外具有所有基本地类别。"
+    }
+  },
+  "deck:Echoing Deeps": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/lci/271/echoing-deeps?utm_source=api",
+    "sourceSet": "lci",
+    "sourceCollectorNumber": "346",
+    "english": {
+      "name": "Echoing Deeps",
+      "typeLine": "Land — Cave",
+      "text": "You may have this land enter tapped as a copy of any land card in a graveyard, except it's a Cave in addition to its other types.\n{T}: Add {C}."
+    },
+    "zh": {
+      "name": "回响深渊",
+      "typeLine": "地 — 洞窟",
+      "text": "你可以使回响深渊当成坟墓场中任一地牌的复制品来横置进入战场，但它额外具有洞窟此类别。\n{T}：加{C}。"
+    }
+  },
+  "deck:Endurance": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/ecc/51/endurance?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "317",
+    "english": {
+      "name": "Endurance",
+      "typeLine": "Creature — Elemental Incarnation",
+      "text": "Flash\nReach\nWhen this creature enters, up to one target player puts all the cards from their graveyard on the bottom of their library in a random order.\nEvoke—Exile a green card from your hand."
+    },
+    "zh": {
+      "name": "坚忍",
+      "typeLine": "生物 ～元素／化身",
+      "text": "闪现\n延势\n当坚忍进战场时，至多一个目标牌手将其坟墓场中的所有牌以随机顺序置于其牌库底。\n呼魂～从你手上放逐一张绿色牌。"
+    }
+  },
+  "deck:Engineered Explosives": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2xm/252/engineered-explosives?utm_source=api",
+    "sourceSet": "2xm",
+    "sourceCollectorNumber": "252",
+    "english": {
+      "name": "Engineered Explosives",
+      "typeLine": "Artifact",
+      "text": "Sunburst (This artifact enters with a charge counter on it for each color of mana spent to cast it.)\n{2}, Sacrifice this artifact: Destroy each nonland permanent with mana value equal to the number of charge counters on this artifact."
+    },
+    "zh": {
+      "name": "密设爆裂物",
+      "typeLine": "神器",
+      "text": "辉映（用过几种颜色的法术力来施放它，其进战场时上面便有几个充电指示物。）\n{2}，牺牲密设爆裂物：消灭所有总法术力费用等同于密设爆裂物上充电指示物数量的非地永久物。"
+    }
+  },
+  "deck:Firespout": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/clu/190/firespout?utm_source=api",
+    "sourceSet": "shm",
+    "sourceCollectorNumber": "205",
+    "english": {
+      "name": "Firespout",
+      "typeLine": "Sorcery",
+      "text": "Firespout deals 3 damage to each creature without flying if {R} was spent to cast this spell and 3 damage to each creature with flying if {G} was spent to cast this spell. (Do both if {R}{G} was spent.)"
+    },
+    "zh": {
+      "name": "火龙卷",
+      "typeLine": "法术",
+      "text": "如果使用火龙卷时支付了{R}，则火龙卷对每个不具飞行异能的生物各造成3点伤害；如果使用它时支付了{G}，则它对每个具飞行异能的生物各造成3点伤害。 （如果支付了{R}{G}，则两者都作。）"
+    }
+  },
+  "deck:Force of Vigor": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh1/164/force-of-vigor?utm_source=api",
+    "sourceSet": "otp",
+    "sourceCollectorNumber": "29",
+    "english": {
+      "name": "Force of Vigor",
+      "typeLine": "Instant",
+      "text": "If it's not your turn, you may exile a green card from your hand rather than pay this spell's mana cost.\nDestroy up to two target artifacts and/or enchantments."
+    },
+    "zh": {
+      "name": "活旺之力",
+      "typeLine": "瞬间",
+      "text": "如果当前不是你的回合，则你可以从你手上放逐一张绿色牌，而不支付此咒语的法术力费用。\n消灭至多两个目标神器和／或结界。"
+    }
+  },
+  "deck:Forest": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/hob/198/forest?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Forest",
+      "typeLine": "Basic Land — Forest",
+      "text": "({T}: Add {G}.)"
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Green Sun's Zenith": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2x2/150/green-suns-zenith?utm_source=api",
+    "sourceSet": "2x2",
+    "sourceCollectorNumber": "461",
+    "english": {
+      "name": "Green Sun's Zenith",
+      "typeLine": "Sorcery",
+      "text": "Search your library for a green creature card with mana value X or less, put it onto the battlefield, then shuffle. Shuffle Green Sun's Zenith into its owner's library."
+    },
+    "zh": {
+      "name": "绿阳当空",
+      "typeLine": "法术",
+      "text": "从你牌库中搜寻一张法术力值等于或小于X的绿色生物牌，将之放进战场，然后洗牌。将绿阳当空洗入其拥有者的牌库。"
+    }
+  },
+  "deck:Gruul Turf": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/ecc/152/gruul-turf?utm_source=api",
+    "sourceSet": "2x2",
+    "sourceCollectorNumber": "407",
+    "english": {
+      "name": "Gruul Turf",
+      "typeLine": "Land",
+      "text": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {R}{G}."
+    },
+    "zh": {
+      "name": "古鲁地盘",
+      "typeLine": "地",
+      "text": "古鲁地盘须横置进战场。\n当古鲁地盘进战场时，将一个由你操控的地移回其拥有者手上。\n{T}：加{R}{G}。"
+    }
+  },
+  "deck:Hanweir Battlements": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/inr/279/hanweir-battlements?utm_source=api",
+    "sourceSet": "emn",
+    "sourceCollectorNumber": "204",
+    "english": {
+      "name": "Hanweir Battlements",
+      "typeLine": "Land",
+      "text": "{T}: Add {C}.\n{R}, {T}: Target creature gains haste until end of turn.\n{3}{R}{R}, {T}: If you both own and control this land and a creature named Hanweir Garrison, exile them, then meld them into Hanweir, the Writhing Township."
+    },
+    "zh": {
+      "name": "翰威城垛",
+      "typeLine": "地",
+      "text": "{T}：加{C}到你的法术力池中。\n{R}，{T}：目标生物获得敏捷异能直到回合结束。\n{3}{R}{R}，{T}：如果由你拥有且由你操控的永久物中同时有翰威城垛与一个名称为翰威驻防兵的生物，则放逐它们，然后将它们融合为纠拧镇区翰威。"
+    }
+  },
+  "deck:Hanweir, the Writhing Township": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/inr/157b/hanweir-the-writhing-township?utm_source=api",
+    "sourceSet": "emn",
+    "sourceCollectorNumber": "130b",
+    "english": {
+      "name": "Hanweir, the Writhing Township",
+      "typeLine": "Legendary Creature — Eldrazi Ooze",
+      "text": "Trample, haste\nWhenever Hanweir attacks, create two 3/2 colorless Eldrazi Horror creature tokens that are tapped and attacking."
+    },
+    "zh": {
+      "name": "纠拧镇区翰威",
+      "typeLine": "传奇生物～奥札奇／流浆",
+      "text": "践踏，敏捷\n每当纠拧镇区翰威攻击时，将两个3/2无色奥札奇／惊惧兽衍生生物横置放进战场且正进行攻击。"
+    }
+  },
+  "deck:Haywire Mite": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/soc/349/haywire-mite?utm_source=api",
+    "sourceSet": "bro",
+    "sourceCollectorNumber": "199",
+    "english": {
+      "name": "Haywire Mite",
+      "typeLine": "Artifact Creature — Insect",
+      "text": "When this creature dies, you gain 2 life.\n{G}, Sacrifice this creature: Exile target noncreature artifact or noncreature enchantment."
+    },
+    "zh": {
+      "name": "失控虫械",
+      "typeLine": "神器生物 ～昆虫",
+      "text": "当失控虫械死去时，你获得2点生命。\n{G}，牺牲失控虫械：放逐目标非生物神器或非生物结界。"
+    }
+  },
+  "deck:Lotus Field": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/soc/385/lotus-field?utm_source=api",
+    "sourceSet": "m20",
+    "sourceCollectorNumber": "249",
+    "english": {
+      "name": "Lotus Field",
+      "typeLine": "Land",
+      "text": "Hexproof\nThis land enters tapped.\nWhen this land enters, sacrifice two lands.\n{T}: Add three mana of any one color."
+    },
+    "zh": {
+      "name": "莲花田野",
+      "typeLine": "地",
+      "text": "辟邪\n莲花田野须横置进战场。\n当莲花田野进战场时，牺牲两个地。\n{T}：加三点任意颜色的单色法术力。"
+    }
+  },
+  "deck:Otawara, Soaring City": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/neo/271/otawara-soaring-city?utm_source=api",
+    "sourceSet": "neo",
+    "sourceCollectorNumber": "503",
+    "english": {
+      "name": "Otawara, Soaring City",
+      "typeLine": "Legendary Land",
+      "text": "{T}: Add {U}.\nChannel — {3}{U}, Discard this card: Return target artifact, creature, enchantment, or planeswalker to its owner's hand. This ability costs {1} less to activate for each legendary creature you control."
+    },
+    "zh": {
+      "name": "霄城大田原",
+      "typeLine": "传奇地",
+      "text": "{T}：加{U}。\n魂力～{3}{U}，弃掉霄城大田原：将目标神器，生物，结界或鹏洛客移回其拥有者手上。你每操控一个传奇生物，此异能便减少{1}来起动。"
+    }
+  },
+  "deck:Primeval Titan": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/ima/183/primeval-titan?utm_source=api",
+    "sourceSet": "tsr",
+    "sourceCollectorNumber": "365",
+    "english": {
+      "name": "Primeval Titan",
+      "typeLine": "Creature — Giant",
+      "text": "Trample\nWhenever this creature enters or attacks, you may search your library for up to two land cards, put them onto the battlefield tapped, then shuffle."
+    },
+    "zh": {
+      "name": "太古泰坦",
+      "typeLine": "生物 ～巨人",
+      "text": "践踏\n每当太古泰坦进战场或攻击时，你可以从你的牌库中搜寻至多两张地牌，将它们横置放进战场，然后将你的牌库洗牌。"
+    }
+  },
+  "deck:Scapeshift": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/m19/201/scapeshift?utm_source=api",
+    "sourceSet": "m19",
+    "sourceCollectorNumber": "201",
+    "english": {
+      "name": "Scapeshift",
+      "typeLine": "Sorcery",
+      "text": "Sacrifice any number of lands. Search your library for up to that many land cards, put them onto the battlefield tapped, then shuffle."
+    },
+    "zh": {
+      "name": "变境",
+      "typeLine": "法术",
+      "text": "牺牲任意数量的地。从你的牌库中搜寻至多该数量的地牌，将它们横置进战场，然后将你的牌库洗牌。"
+    }
+  },
+  "deck:Shifting Woodland": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/228/shifting-woodland?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "357",
+    "english": {
+      "name": "Shifting Woodland",
+      "typeLine": "Land",
+      "text": "This land enters tapped unless you control a Forest.\n{T}: Add {G}.\nDelirium — {2}{G}{G}: This land becomes a copy of target permanent card in your graveyard until end of turn. Activate only if there are four or more card types among cards in your graveyard."
+    },
+    "zh": {
+      "name": "变幻林地",
+      "typeLine": "地",
+      "text": "除非你操控树林，否则变幻林地须横置进战场。\n{T}：加{G}。\n躁狂～{2}{G}{G}：变幻林地成为目标在你坟墓场中的永久物牌之复制品直到回合结束。只能于你坟墓场中牌的牌张类别有四种或更多时起动。"
+    }
+  },
+  "deck:Simic Growth Chamber": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/dsc/298/simic-growth-chamber?utm_source=api",
+    "sourceSet": "moc",
+    "sourceCollectorNumber": "424",
+    "english": {
+      "name": "Simic Growth Chamber",
+      "typeLine": "Land",
+      "text": "This land enters tapped.\nWhen this land enters, return a land you control to its owner's hand.\n{T}: Add {G}{U}."
+    },
+    "zh": {
+      "name": "析米克生长室",
+      "typeLine": "地",
+      "text": "析米克生长室须横置进战场。\n当析米克生长室进战场时，将一个由你操控的地移回其拥有者手上。\n{T}：加{G}{U}。"
+    }
+  },
+  "deck:Six": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/169/six?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "484",
+    "english": {
+      "name": "Six",
+      "typeLine": "Legendary Creature — Treefolk",
+      "text": "Reach\nWhenever Six attacks, mill three cards. You may put a land card from among them into your hand.\nDuring your turn, nonland permanent cards in your graveyard have retrace. (You may cast permanent cards from your graveyard by discarding a land card in addition to paying their other costs.)"
+    },
+    "zh": {
+      "name": "六树妖",
+      "typeLine": "传奇生物 — 树妖",
+      "text": "延势\n每当六树妖攻击时，磨三张牌。你可以将其中一张地牌置于你手上。\n只要是在你的回合中，你坟墓场中的非地永久物牌便具有追溯异能。"
+    }
+  },
+  "deck:Spelunking": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/lci/213/spelunking?utm_source=api",
+    "sourceSet": "lci",
+    "sourceCollectorNumber": "213",
+    "english": {
+      "name": "Spelunking",
+      "typeLine": "Enchantment",
+      "text": "When this enchantment enters, draw a card, then you may put a land card from your hand onto the battlefield. If you put a Cave onto the battlefield this way, you gain 4 life.\nLands you control enter untapped."
+    },
+    "zh": {
+      "name": "探查洞穴",
+      "typeLine": "结界",
+      "text": "当探查洞穴进战场时，抓一张牌，然后你可以将一张地牌从你手上放进战场。如果你以此法将一个洞窟放进战场，则你获得4点生命。\n由你操控的地都未横置地进战场。"
+    }
+  },
+  "deck:Summoner's Pact": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/tsr/234/summoners-pact?utm_source=api",
+    "sourceSet": "tsr",
+    "sourceCollectorNumber": "234",
+    "english": {
+      "name": "Summoner's Pact",
+      "typeLine": "Instant",
+      "text": "Search your library for a green creature card, reveal it, put it into your hand, then shuffle.\nAt the beginning of your next upkeep, pay {2}{G}{G}. If you don't, you lose the game."
+    },
+    "zh": {
+      "name": "召唤师条约",
+      "typeLine": "瞬间",
+      "text": "从你的牌库中搜寻一张绿色生物牌，展示该牌，将它置于你手上，然后将你的牌库洗牌。\n在你的下一个维持开始时，支付{2}{G}{G}。若你未如此作，则你输掉这盘游戏。"
+    }
+  },
+  "deck:Tolaria West": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/tsr/286/tolaria-west?utm_source=api",
+    "sourceSet": "tsr",
+    "sourceCollectorNumber": "286",
+    "english": {
+      "name": "Tolaria West",
+      "typeLine": "Land",
+      "text": "This land enters tapped.\n{T}: Add {U}.\nTransmute {1}{U}{U} ({1}{U}{U}, Discard this card: Search your library for a card with mana value 0, reveal it, put it into your hand, then shuffle. Transmute only as a sorcery.)"
+    },
+    "zh": {
+      "name": "陶拉里亚西境",
+      "typeLine": "地",
+      "text": "陶拉里亚西境须横置进战场。\n{T}：加{U}。\n易质{1}{U}{U}（{1}{U}{U}，弃掉此牌：从你的牌库中搜寻一张总法术费用为0的牌，展示该牌，并置于你手上，然后将你的牌库洗牌。易质的时机视同法术。）"
+    }
+  },
+  "deck:Trinisphere": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2xm/303/trinisphere?utm_source=api",
+    "sourceSet": "2xm",
+    "sourceCollectorNumber": "303",
+    "english": {
+      "name": "Trinisphere",
+      "typeLine": "Artifact",
+      "text": "As long as this artifact is untapped, each spell that would cost less than three mana to cast costs three mana to cast. (Additional mana in the cost may be paid with any color of mana or colorless mana. For example, a spell that would cost {1}{B} to cast costs {2}{B} to cast instead.)"
+    },
+    "zh": {
+      "name": "三定法球",
+      "typeLine": "神器",
+      "text": "只要三定法球未横置，每个施放时要支付的法术力少于三点之咒语均须支付三点法术力来施放。（需额外支付的费用可以用任意颜色的法术力或无色法术力来支付。举例来说，要支付{1}{B}来施放的咒语，则改为要支付{2}{B}来施放。)"
+    }
+  },
+  "deck:Urza's Cave": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/234/urzas-cave?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "234",
+    "english": {
+      "name": "Urza's Cave",
+      "typeLine": "Land — Urza's Cave",
+      "text": "{T}: Add {C}.\n{3}, {T}, Sacrifice this land: Search your library for a land card, put it onto the battlefield tapped, then shuffle."
+    },
+    "zh": {
+      "name": "克撒的洞窟",
+      "typeLine": "地 — 克撒的／洞窟",
+      "text": "{T}：加{C}。\n{3}，{T}，牺牲克撒的洞窟：从你牌库中搜寻一张地牌，将之横置放进战场，然后洗牌。"
+    }
+  },
+  "deck:Urza's Saga": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/259/urzas-saga?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "380",
+    "english": {
+      "name": "Urza's Saga",
+      "typeLine": "Enchantment Land — Urza's Saga",
+      "text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — This Saga gains \"{T}: Add {C}.\"\nII — This Saga gains \"{2}, {T}: Create a 0/0 colorless Construct artifact creature token with 'This token gets +1/+1 for each artifact you control.'\"\nIII — Search your library for an artifact card with mana cost {0} or {1}, put it onto the battlefield, then shuffle."
+    },
+    "zh": {
+      "name": "克撒传",
+      "typeLine": "结界地 ～克撒的／传纪",
+      "text": "（于此传纪进战场时及于你抓牌步骤后，加一个学问指示物。到III后牺牲之。）\nI — 克撒传获得「{T}：加{C}。」\nII — 克撒传获得「{2}，{T}：派出一个0/0无色组构体衍生神器生物，且具有『你每操控一个神器，此生物便得+1/+1。』」\nIII — 从你的牌库中搜寻一张法术力费用为{0}或{1}的神器牌，将之放进战场，然后洗牌。"
+    }
+  },
+  "deck:Valakut, the Molten Pinnacle": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/zen/228/valakut-the-molten-pinnacle?utm_source=api",
+    "sourceSet": "zne",
+    "sourceCollectorNumber": "29",
+    "english": {
+      "name": "Valakut, the Molten Pinnacle",
+      "typeLine": "Land",
+      "text": "This land enters tapped.\nWhenever a Mountain you control enters, if you control at least five other Mountains, you may have this land deal 3 damage to any target.\n{T}: Add {R}."
+    },
+    "zh": {
+      "name": "熔天顶瓦拉库",
+      "typeLine": "地",
+      "text": "熔天顶瓦拉库须横置进战场。\n每当一个山脉在你的操控下进战场时，若你操控至少五个其他山脉，则你可以使熔天顶瓦拉库对任意一个目标造成3点伤害。\n{T}：加{R}。"
+    }
+  },
+  "deck:Vesuva": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/tsr/289/vesuva?utm_source=api",
+    "sourceSet": "tsr",
+    "sourceCollectorNumber": "289",
+    "english": {
+      "name": "Vesuva",
+      "typeLine": "Land",
+      "text": "You may have this land enter tapped as a copy of any land on the battlefield."
+    },
+    "zh": {
+      "name": "维苏瓦",
+      "typeLine": "地",
+      "text": "你可以使维苏瓦当成战场上任一地的复制品来横置进战场。"
+    }
+  },
+  "deck:Vexing Bauble": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/212/vexing-bauble?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "212",
+    "english": {
+      "name": "Vexing Bauble",
+      "typeLine": "Artifact",
+      "text": "Whenever a player casts a spell, if no mana was spent to cast it, counter that spell.\n{1}, {T}, Sacrifice this artifact: Draw a card."
+    },
+    "zh": {
+      "name": "乱心饰品",
+      "typeLine": "神器",
+      "text": "每当任一牌手施放咒语，若施放它时未支付过法术力，则反击该咒语。\n{1}，{T}，牺牲乱心饰品：抓一张牌。"
+    }
+  },
+  "deck:Ajani, Nacatl Pariah": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/237/ajani-nacatl-pariah-ajani-nacatl-avenger?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "442",
+    "english": {
+      "name": "Ajani, Nacatl Pariah // Ajani, Nacatl Avenger",
+      "typeLine": "Ajani, Nacatl Pariah\nLegendary Creature — Cat Warrior\n//\nAjani, Nacatl Avenger\nLegendary Planeswalker — Ajani",
+      "text": "Ajani, Nacatl Pariah\nWhen Ajani enters, create a 2/1 white Cat Warrior creature token.\nWhenever one or more other Cats you control die, you may exile Ajani, then return him to the battlefield transformed under his owner's control.\n//\nAjani, Nacatl Avenger\n+2: Put a +1/+1 counter on each Cat you control.\n0: Create a 2/1 white Cat Warrior creature token. When you do, if you control a red permanent other than Ajani, he deals damage equal to the number of creatures you control to any target.\n−4: Each opponent chooses an artifact, a creature, an enchantment, and a planeswalker from among the nonland permanents they control, then sacrifices the rest."
+    },
+    "zh": {
+      "name": "拿卡地贱民阿耶尼\n//\n拿卡地复仇者阿耶尼",
+      "typeLine": "拿卡地贱民阿耶尼\n传奇生物 — 猫／战士\n//\n拿卡地复仇者阿耶尼\n传奇鹏洛客 — 阿耶尼",
+      "text": "拿卡地贱民阿耶尼\n当拿卡地贱民阿耶尼进战场时，派出一个2/1白色猫／战士衍生生物。\n每当一个或数个由你操控的其他猫死去时，你可以放逐阿耶尼，然后将他在其拥有者的操控下移回战场且已转化。\n//\n拿卡地复仇者阿耶尼\n+2：在每个由你操控的猫上各放置一个+1/+1指示物。\n0：派出一个2/1白色猫／战士衍生生物。当你如此作时，若你除拿卡地复仇者阿耶尼以外还操控红色永久物，则他对任意一个目标造成伤害，其数量等同于由你操控的生物数量。\n−4：每位对手各从由其操控的非地永久物中选择一个神器、一个生物、一个结界和一个鹏洛客，然后牺牲其余的非地永久物。"
+    }
+  },
+  "deck:Arena of Glory": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/215/arena-of-glory?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "351",
+    "english": {
+      "name": "Arena of Glory",
+      "typeLine": "Land",
+      "text": "This land enters tapped unless you control a Mountain.\n{T}: Add {R}.\n{R}, {T}, Exert this land: Add {R}{R}. If that mana is spent on a creature spell, it gains haste until end of turn. (An exerted permanent won't untap during your next untap step.)"
+    },
+    "zh": {
+      "name": "荣光竞技场",
+      "typeLine": "地",
+      "text": "除非你操控山脉，否则荣光竞技场须横置进战场。\n{T}：加{R}。\n{R}，{T}，耗竭荣光竞技场：加{R}{R}。如果该法术力用以支付生物咒语，则它获得敏捷异能直到回合结束。"
+    }
+  },
+  "deck:Arid Mesa": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/244/arid-mesa?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "436",
+    "english": {
+      "name": "Arid Mesa",
+      "typeLine": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Mountain or Plains card, put it onto the battlefield, then shuffle."
+    },
+    "zh": {
+      "name": "不毛高地",
+      "typeLine": "地",
+      "text": "{T}，支付1点生命，牺牲不毛高地：从你的牌库中搜寻一张山脉或平原牌，将之放进战场，然后洗牌。"
+    }
+  },
+  "deck:Celestial Purge": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mm2/11/celestial-purge?utm_source=api",
+    "sourceSet": "mm2",
+    "sourceCollectorNumber": "11",
+    "english": {
+      "name": "Celestial Purge",
+      "typeLine": "Instant",
+      "text": "Exile target black or red permanent."
+    },
+    "zh": {
+      "name": "天界涤净",
+      "typeLine": "瞬间",
+      "text": "放逐目标黑色或红色永久物。"
+    }
+  },
+  "deck:Elegant Parlor": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mkm/260/elegant-parlor?utm_source=api",
+    "sourceSet": "mkm",
+    "sourceCollectorNumber": "325",
+    "english": {
+      "name": "Elegant Parlor",
+      "typeLine": "Land — Mountain Plains",
+      "text": "({T}: Add {R} or {W}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
+    },
+    "zh": {
+      "name": "优雅客厅",
+      "typeLine": "地 — 山脉／平原",
+      "text": "优雅客厅须横置进战场。\n当优雅客厅进战场时，刺探1。"
+    }
+  },
+  "deck:Fable of the Mirror-Breaker": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/neo/141/fable-of-the-mirror-breaker-reflection-of-kiki-jiki?utm_source=api",
+    "sourceSet": "neo",
+    "sourceCollectorNumber": "141",
+    "english": {
+      "name": "Fable of the Mirror-Breaker // Reflection of Kiki-Jiki",
+      "typeLine": "Fable of the Mirror-Breaker\nEnchantment — Saga\n//\nReflection of Kiki-Jiki\nEnchantment Creature — Goblin Shaman",
+      "text": "Fable of the Mirror-Breaker\n(As this Saga enters and after your draw step, add a lore counter.)\nI — Create a 2/2 red Goblin Shaman creature token with \"Whenever this token attacks, create a Treasure token.\"\nII — You may discard up to two cards. If you do, draw that many cards.\nIII — Exile this Saga, then return it to the battlefield transformed under your control.\n//\nReflection of Kiki-Jiki\n{1}, {T}: Create a token that's a copy of another target nonlegendary creature you control, except it has haste. Sacrifice it at the beginning of the next end step."
+    },
+    "zh": {
+      "name": "破镜奇谭\n//\n奇奇几奇映影",
+      "typeLine": "破镜奇谭\n结界 — 传纪\n//\n奇奇几奇映影\n结界生物 — 鬼怪／祭师",
+      "text": "破镜奇谭\n（于此传纪进战场时及于你抓牌步骤后，加一个学问指示物。）\nI — 派出一个2/2红色鬼怪／祭师衍生生物，且具有「每当此生物攻击时，派出一个珍宝衍生物。」\nII — 你可以弃至多两张牌。若你如此作，则抓等量的牌。\nIII — 放逐此传纪，然后将它在你的操控下移回战场且已转化。\n//\n奇奇几奇映影\n{1}，{T}：派出一个衍生物，此衍生物为另一个目标由你操控之非传奇生物的复制品，但它具有敏捷异能。在下一个结束步骤开始时，将它牺牲。"
+    }
+  },
+  "deck:Galvanic Discharge": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/122/galvanic-discharge?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "417",
+    "english": {
+      "name": "Galvanic Discharge",
+      "typeLine": "Instant",
+      "text": "Choose target creature or planeswalker. You get {E}{E}{E} (three energy counters), then you may pay any amount of {E}. Galvanic Discharge deals that much damage to that permanent."
+    },
+    "zh": {
+      "name": "电流涌射",
+      "typeLine": "瞬间",
+      "text": "选择目标生物或鹏洛客。你得到{E}{E}{E}，然后你可以支付任意数量的{E}。电流涌射对该永久物造成等量的伤害。"
+    }
+  },
+  "deck:Ghost Vacuum": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/dsk/248/ghost-vacuum?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Ghost Vacuum",
+      "typeLine": "Artifact",
+      "text": "{T}: Exile target card from a graveyard.\n{6}, {T}, Sacrifice this artifact: Put each creature card exiled with this artifact onto the battlefield under your control with a flying counter on it. Each of them is a 1/1 Spirit in addition to its other types. Activate only as a sorcery."
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Goblin Bombardment": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/279/goblin-bombardment?utm_source=api",
+    "sourceSet": "wot",
+    "sourceCollectorNumber": "43",
+    "english": {
+      "name": "Goblin Bombardment",
+      "typeLine": "Enchantment",
+      "text": "Sacrifice a creature: This enchantment deals 1 damage to any target."
+    },
+    "zh": {
+      "name": "鬼怪轰炸",
+      "typeLine": "结界",
+      "text": "牺牲一个生物：鬼怪轰炸对任意一个目标造成1点伤害。"
+    }
+  },
+  "deck:Guide of Souls": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/29/guide-of-souls?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "448",
+    "english": {
+      "name": "Guide of Souls",
+      "typeLine": "Creature — Human Cleric",
+      "text": "Whenever another creature you control enters, you gain 1 life and get {E} (an energy counter).\nWhenever you attack, you may pay {E}{E}{E}. When you do, put two +1/+1 counters and a flying counter on target attacking creature. It becomes an Angel in addition to its other types."
+    },
+    "zh": {
+      "name": "导灵僧",
+      "typeLine": "生物 — 人类／僧侣",
+      "text": "每当另一个生物在你的操控下进战场时，你获得1点生命且得到{E}。\n每当你攻击时，你可以支付{E}{E}{E}。当你如此作时，在目标进行攻击的生物上放置两个+1/+1指示物和一个飞行指示物。它成为天使，且仍具有原本类别。"
+    }
+  },
+  "deck:High Noon": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/otj/15/high-noon?utm_source=api",
+    "sourceSet": "otj",
+    "sourceCollectorNumber": "314",
+    "english": {
+      "name": "High Noon",
+      "typeLine": "Enchantment",
+      "text": "Each player can't cast more than one spell each turn.\n{4}{R}, Sacrifice this enchantment: It deals 5 damage to any target."
+    },
+    "zh": {
+      "name": "日正当中",
+      "typeLine": "结界",
+      "text": "每位牌手每回合所施放的咒语不能多于一个。\n{4}{R}，牺牲日正当中：它对任意一个目标造成5点伤害。"
+    }
+  },
+  "deck:Marsh Flats": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/248/marsh-flats?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "437",
+    "english": {
+      "name": "Marsh Flats",
+      "typeLine": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Swamp card, put it onto the battlefield, then shuffle."
+    },
+    "zh": {
+      "name": "沼地平野",
+      "typeLine": "地",
+      "text": "{T}，支付1点生命，牺牲沼地平野：从你的牌库中搜寻一张平原或沼泽牌，将之放进战场，然后洗牌。"
+    }
+  },
+  "deck:Molten Rain": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mm3/103/molten-rain?utm_source=api",
+    "sourceSet": "tsr",
+    "sourceCollectorNumber": "348",
+    "english": {
+      "name": "Molten Rain",
+      "typeLine": "Sorcery",
+      "text": "Destroy target land. If that land was nonbasic, Molten Rain deals 2 damage to the land's controller."
+    },
+    "zh": {
+      "name": "融铁雨",
+      "typeLine": "法术",
+      "text": "消灭目标地。如果该地为非基本地，则融铁雨对该地的操控者造成2点伤害。"
+    }
+  },
+  "deck:Mountain": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/hob/197/mountain?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Mountain",
+      "typeLine": "Basic Land — Mountain",
+      "text": "({T}: Add {R}.)"
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Obsidian Charmaw": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/137/obsidian-charmaw?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "353",
+    "english": {
+      "name": "Obsidian Charmaw",
+      "typeLine": "Creature — Dragon",
+      "text": "This spell costs {1} less to cast for each land your opponents control that could produce {C}.\nFlying\nWhen this creature enters, destroy target nonbasic land an opponent controls."
+    },
+    "zh": {
+      "name": "黑曜石焰喉龙",
+      "typeLine": "生物 ～龙",
+      "text": "所有对手每操控一个能产生{C}的地，此咒语便减少{1}来施放。\n飞行\n当黑曜石焰喉龙进战场时，消灭目标由对手操控的非基本地。"
+    }
+  },
+  "deck:Ocelot Pride": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/38/ocelot-pride?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "394",
+    "english": {
+      "name": "Ocelot Pride",
+      "typeLine": "Creature — Cat",
+      "text": "First strike, lifelink\nAscend (If you control ten or more permanents, you get the city's blessing for the rest of the game.)\nAt the beginning of your end step, if you gained life this turn, create a 1/1 white Cat creature token. Then if you have the city's blessing, for each token you control that entered this turn, create a token that's a copy of it."
+    },
+    "zh": {
+      "name": "豹猫群",
+      "typeLine": "生物 — 猫",
+      "text": "先攻，系命\n登殿\n在你的结束步骤开始时，若你本回合中获得过生命，则派出一个1/1白色的猫衍生生物。然后如果你有黄金城祝福，则对每个由你操控且于本回合进战场的衍生物而言，派出一个为其复制品的衍生物。"
+    }
+  },
+  "deck:Orim's Chant": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/265/orims-chant?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "323",
+    "english": {
+      "name": "Orim's Chant",
+      "typeLine": "Instant",
+      "text": "Kicker {W} (You may pay an additional {W} as you cast this spell.)\nTarget player can't cast spells this turn. If this spell was kicked, creatures can't attack this turn."
+    },
+    "zh": {
+      "name": "欧琳的吟颂",
+      "typeLine": "瞬间",
+      "text": "增幅{W}\n目标牌手本回合不能施放咒语。如果此咒语已增幅，则生物本回合不能攻击。"
+    }
+  },
+  "deck:Phlage, Titan of Fire's Fury": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/197/phlage-titan-of-fires-fury?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "493",
+    "english": {
+      "name": "Phlage, Titan of Fire's Fury",
+      "typeLine": "Legendary Creature — Elder Giant",
+      "text": "When Phlage enters, sacrifice it unless it escaped.\nWhenever Phlage enters or attacks, it deals 3 damage to any target and you gain 3 life.\nEscape—{R}{R}{W}{W}, Exile five other cards from your graveyard. (You may cast this card from your graveyard for its escape cost.)"
+    },
+    "zh": {
+      "name": "焰忿泰坦斐拉革",
+      "typeLine": "传奇生物 — 长老／巨人",
+      "text": "当斐拉革进战场时，除非它已逸脱，否则牺牲之。\n每当斐拉革进战场或攻击时，它对任意一个目标造成3点伤害且你获得3点生命。\n逸脱～{R}{R}{W}{W}，从你的坟墓场放逐五张其他牌。"
+    }
+  },
+  "deck:Plains": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/hob/194/plains?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Plains",
+      "typeLine": "Basic Land — Plains",
+      "text": "({T}: Add {W}.)"
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Ragavan, Nimble Pilferer": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/138/ragavan-nimble-pilferer?utm_source=api",
+    "sourceSet": "mul",
+    "sourceCollectorNumber": "21",
+    "english": {
+      "name": "Ragavan, Nimble Pilferer",
+      "typeLine": "Legendary Creature — Monkey Pirate",
+      "text": "Whenever Ragavan deals combat damage to a player, create a Treasure token and exile the top card of that player's library. Until end of turn, you may cast that card.\nDash {1}{R} (You may cast this spell for its dash cost. If you do, it gains haste, and it's returned from the battlefield to its owner's hand at the beginning of the next end step.)"
+    },
+    "zh": {
+      "name": "巧手窃猴勒格文",
+      "typeLine": "传奇生物 ～猴／海盗",
+      "text": "每当巧手窃猴勒格文对任一牌手造成战斗伤害时，派出一个珍宝衍生物并放逐该牌手的牌库顶牌。直到回合结束，你可以施放该牌。\n掩袭{1}{R}（你可以支付此咒语的掩袭费用来施放它。如果你如此作，则它获得敏捷异能，且在下个结束步骤开始时便需从战场移回其拥有者手上。）"
+    }
+  },
+  "deck:Ranger-Captain of Eos": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh1/21/ranger-captain-of-eos?utm_source=api",
+    "sourceSet": "mh1",
+    "sourceCollectorNumber": "21",
+    "english": {
+      "name": "Ranger-Captain of Eos",
+      "typeLine": "Creature — Human Soldier Ranger",
+      "text": "When this creature enters, you may search your library for a creature card with mana value 1 or less, reveal it, put it into your hand, then shuffle.\nSacrifice this creature: Your opponents can't cast noncreature spells this turn."
+    },
+    "zh": {
+      "name": "亿欧护林队长",
+      "typeLine": "生物 ～人类／士兵",
+      "text": "当亿欧护林队长进战场时，你可以从你的牌库中搜寻一张总法术力费用等于或小于1的生物牌，展示该牌，将它置于你手上，然后将你的牌库洗牌。\n牺牲亿欧护林队长：所有对手本回合都不能施放非生物咒语。"
+    }
+  },
+  "deck:Sacred Foundry": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/eoe/256/sacred-foundry?utm_source=api",
+    "sourceSet": "rvr",
+    "sourceCollectorNumber": "409",
+    "english": {
+      "name": "Sacred Foundry",
+      "typeLine": "Land — Mountain Plains",
+      "text": "({T}: Add {R} or {W}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."
+    },
+    "zh": {
+      "name": "圣洁锻炉",
+      "typeLine": "地 — 山脉／平原",
+      "text": "于圣洁锻炉进战场时，你可以支付2点生命。如果你未如此作，则圣洁锻炉须横置进战场。"
+    }
+  },
+  "deck:Showdown of the Skalds": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/khm/229/showdown-of-the-skalds?utm_source=api",
+    "sourceSet": "khm",
+    "sourceCollectorNumber": "229",
+    "english": {
+      "name": "Showdown of the Skalds",
+      "typeLine": "Enchantment — Saga",
+      "text": "(As this Saga enters and after your draw step, add a lore counter. Sacrifice after III.)\nI — Exile the top four cards of your library. Until the end of your next turn, you may play those cards.\nII, III — Whenever you cast a spell this turn, put a +1/+1 counter on target creature you control."
+    },
+    "zh": {
+      "name": "北地诗人赛诗会",
+      "typeLine": "结界 — 传纪",
+      "text": "（于此传纪进战场时及于你抓牌步骤后，加一个学问指示物。到III后牺牲之。）\nI — 放逐你牌库顶的四张牌。直到你下一个回合的回合结束，你可以使用这些牌。\nII, III — 本回合中，每当你施放咒语时，在目标由你操控的生物上放置一个+1/+1指示物。"
+    }
+  },
+  "deck:Static Prison": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/44/static-prison?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "44",
+    "english": {
+      "name": "Static Prison",
+      "typeLine": "Enchantment",
+      "text": "When this enchantment enters, exile target nonland permanent an opponent controls until this enchantment leaves the battlefield. You get {E}{E} (two energy counters).\nAt the beginning of your first main phase, sacrifice this enchantment unless you pay {E}."
+    },
+    "zh": {
+      "name": "静态拘禁",
+      "typeLine": "结界",
+      "text": "当静态拘禁进战场时，放逐目标由对手操控的非地永久物，直到静态拘禁离开战场为止。你得到{E}{E}（两个能量指示物）。\n在你战斗前的行动阶段开始时，除非你支付{E}，否则牺牲静态拘禁。"
+    }
+  },
+  "deck:Surgical Extraction": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2x2/94/surgical-extraction?utm_source=api",
+    "sourceSet": "otp",
+    "sourceCollectorNumber": "19",
+    "english": {
+      "name": "Surgical Extraction",
+      "typeLine": "Instant",
+      "text": "({B/P} can be paid with either {B} or 2 life.)\nChoose target card in a graveyard other than a basic land card. Search its owner's graveyard, hand, and library for any number of cards with the same name as that card and exile them. Then that player shuffles."
+    },
+    "zh": {
+      "name": "手术摘除",
+      "typeLine": "瞬间",
+      "text": "（{B/P}可用{B}或2点生命来支付。）\n选择目标在坟墓场中的牌，且不能是基本地牌。从其拥有者的坟墓场、手牌及牌库中搜寻任意数量与之同名的牌，并将它们放逐。然后该牌手洗牌。"
+    }
+  },
+  "deck:Thraben Charm": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/45/thraben-charm?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "45",
+    "english": {
+      "name": "Thraben Charm",
+      "typeLine": "Instant",
+      "text": "Choose one —\n• Thraben Charm deals damage equal to twice the number of creatures you control to target creature.\n• Destroy target enchantment.\n• Exile any number of target players' graveyards."
+    },
+    "zh": {
+      "name": "瑟班护符",
+      "typeLine": "瞬间",
+      "text": "选择一项～\n•瑟班护符对目标生物造成伤害，其数量等同于由你操控之生物数量的两倍。\n•消灭目标结界。\n•放逐任意数量目标牌手的坟墓场。"
+    }
+  },
+  "deck:Voice of Victory": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/tdm/33/voice-of-victory?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Voice of Victory",
+      "typeLine": "Creature — Human Bard",
+      "text": "Mobilize 2 (Whenever this creature attacks, create two tapped and attacking 1/1 red Warrior creature tokens. Sacrifice them at the beginning of the next end step.)\nYour opponents can't cast spells during your turn."
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Wear // Tear": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/moc/343/wear-tear?utm_source=api",
+    "sourceSet": "pip",
+    "sourceCollectorNumber": "222",
+    "english": {
+      "name": "Wear // Tear",
+      "typeLine": "Wear\nInstant\n//\nTear\nInstant",
+      "text": "Wear\nDestroy target artifact.\nFuse (You may cast one or both halves of this card from your hand.)\n//\nTear\nDestroy target enchantment.\nFuse (You may cast one or both halves of this card from your hand.)"
+    },
+    "zh": {
+      "name": "Wear // Tear\n//\nWear // Tear",
+      "typeLine": "Wear // Tear\n瞬间\n//\nWear // Tear\n瞬间",
+      "text": "Wear // Tear\n消灭目标神器。\n融咒（你可以从你手上单独施放此牌任一边或一同施放两边。）\n//\nWear // Tear\n消灭目标结界。\n融咒（你可以从你手上单独施放此牌任一边或一同施放两边。）"
+    }
+  },
+  "deck:Windswept Heath": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/235/windswept-heath?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "466",
+    "english": {
+      "name": "Windswept Heath",
+      "typeLine": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Forest or Plains card, put it onto the battlefield, then shuffle."
+    },
+    "zh": {
+      "name": "风袭荒地",
+      "typeLine": "地",
+      "text": "{T}，支付1点生命，牺牲风袭荒地：从你牌库中搜寻一张树林或平原牌，将之放进战场，然后洗牌。"
+    }
+  },
+  "deck:Wrath of the Skies": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/49/wrath-of-the-skies?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "397",
+    "english": {
+      "name": "Wrath of the Skies",
+      "typeLine": "Sorcery",
+      "text": "You get X {E} (energy counters), then you may pay any amount of {E}. Destroy each artifact, creature, and enchantment with mana value less than or equal to the amount of {E} paid this way."
+    },
+    "zh": {
+      "name": "天空之怒",
+      "typeLine": "法术",
+      "text": "你得到X个{E}，然后你可以支付任意数量的{E}。消灭所有法术力值等于或小于以此法支付之{E}数量的神器、生物和结界。"
+    }
+  },
+  "deck:Consign to Memory": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/54/consign-to-memory?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "54",
+    "english": {
+      "name": "Consign to Memory",
+      "typeLine": "Instant",
+      "text": "Replicate {1} (When you cast this spell, copy it for each time you paid its replicate cost. You may choose new targets for the copies.)\nCounter target triggered ability or colorless spell."
+    },
+    "zh": {
+      "name": "托诸记忆",
+      "typeLine": "瞬间",
+      "text": "覆诵{1}（当你施放此咒语时，每支付一次覆诵费用，就可以将它复制一次。你可以为每个复制品选择新的目标。）\n反击目标触发式异能或无色咒语。"
+    }
+  },
+  "deck:Counterspell": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/dsc/114/counterspell?utm_source=api",
+    "sourceSet": "cmm",
+    "sourceCollectorNumber": "630",
+    "english": {
+      "name": "Counterspell",
+      "typeLine": "Instant",
+      "text": "Counter target spell."
+    },
+    "zh": {
+      "name": "反击咒语",
+      "typeLine": "瞬间",
+      "text": "反击目标咒语。"
+    }
+  },
+  "deck:Ephemerate": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh1/7/ephemerate?utm_source=api",
+    "sourceSet": "sta",
+    "sourceCollectorNumber": "5",
+    "english": {
+      "name": "Ephemerate",
+      "typeLine": "Instant",
+      "text": "Exile target creature you control, then return it to the battlefield under its owner's control.\nRebound (If you cast this spell from your hand, exile it as it resolves. At the beginning of your next upkeep, you may cast this card from exile without paying its mana cost.)"
+    },
+    "zh": {
+      "name": "流光烁影",
+      "typeLine": "瞬间",
+      "text": "放逐目标由你操控的生物，然后将它在其拥有者的操控下移回战场。\n弹回（如果你从你手上施放此咒语，于它结算时将之放逐。在你的下一个维持开始时，你可以从放逐区施放此牌，且不需支付其法术力费用。）"
+    }
+  },
+  "deck:Flooded Strand": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/220/flooded-strand?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "464",
+    "english": {
+      "name": "Flooded Strand",
+      "typeLine": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for a Plains or Island card, put it onto the battlefield, then shuffle."
+    },
+    "zh": {
+      "name": "潮没水滨",
+      "typeLine": "地",
+      "text": "{T}，支付1点生命，牺牲潮没水滨：从你牌库中搜寻一张平原或海岛牌，将之放进战场，然后洗牌。"
+    }
+  },
+  "deck:Hallowed Fountain": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/ecl/265/hallowed-fountain?utm_source=api",
+    "sourceSet": "rvr",
+    "sourceCollectorNumber": "404",
+    "english": {
+      "name": "Hallowed Fountain",
+      "typeLine": "Land — Plains Island",
+      "text": "({T}: Add {W} or {U}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."
+    },
+    "zh": {
+      "name": "崇圣喷泉",
+      "typeLine": "地 — 平原／海岛",
+      "text": "于崇圣喷泉进战场时，你可以支付2点生命。如果你未如此作，则崇圣喷泉须横置进战场。"
+    }
+  },
+  "deck:Island": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/hob/195/island?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Island",
+      "typeLine": "Basic Land — Island",
+      "text": "({T}: Add {U}.)"
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Lórien Revealed": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/ltr/60/l%C3%B3rien-revealed?utm_source=api",
+    "sourceSet": "ltr",
+    "sourceCollectorNumber": "60",
+    "english": {
+      "name": "Lórien Revealed",
+      "typeLine": "Sorcery",
+      "text": "Draw three cards.\nIslandcycling {1} ({1}, Discard this card: Search your library for an Island card, reveal it, put it into your hand, then shuffle.)"
+    },
+    "zh": {
+      "name": "揭现罗瑞恩",
+      "typeLine": "法术",
+      "text": "抓三张牌。\n循环海岛{1}（{1}，弃掉此牌：从你的牌库中搜寻一张海岛牌，展示该牌，将它置于你手上，然后洗牌。）"
+    }
+  },
+  "deck:Meticulous Archive": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mkm/264/meticulous-archive?utm_source=api",
+    "sourceSet": "mkm",
+    "sourceCollectorNumber": "328",
+    "english": {
+      "name": "Meticulous Archive",
+      "typeLine": "Land — Plains Island",
+      "text": "({T}: Add {W} or {U}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
+    },
+    "zh": {
+      "name": "整洁档案库",
+      "typeLine": "地 — 平原／海岛",
+      "text": "整洁档案库须横置进战场。\n当整洁档案库进战场时，刺探1。"
+    }
+  },
+  "deck:Mystical Dispute": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/eld/58/mystical-dispute?utm_source=api",
+    "sourceSet": "eld",
+    "sourceCollectorNumber": "58",
+    "english": {
+      "name": "Mystical Dispute",
+      "typeLine": "Instant",
+      "text": "This spell costs {2} less to cast if it targets a blue spell.\nCounter target spell unless its controller pays {3}."
+    },
+    "zh": {
+      "name": "神秘干扰",
+      "typeLine": "瞬间",
+      "text": "如果此咒语以蓝色咒语为目标，则它减少{2}来施放。\n除非目标咒语的操控者支付{3}，否则反击之。"
+    }
+  },
+  "deck:Narset, Parter of Veils": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/cmm/853/narset-parter-of-veils?utm_source=api",
+    "sourceSet": "war",
+    "sourceCollectorNumber": "61",
+    "english": {
+      "name": "Narset, Parter of Veils",
+      "typeLine": "Legendary Planeswalker — Narset",
+      "text": "Each opponent can't draw more than one card each turn.\n−2: Look at the top four cards of your library. You may reveal a noncreature, nonland card from among them and put it into your hand. Put the rest on the bottom of your library in a random order."
+    },
+    "zh": {
+      "name": "揭帷娜尔施",
+      "typeLine": "传奇鹏洛客 ～娜尔施",
+      "text": "每位对手每回合所抓的牌不能多于一张。\n−2：检视你牌库顶的四张牌。你可以展示其中一张非生物且非地的牌，并将它置于你手上。将其余的牌以随机顺序置于你的牌库底。"
+    }
+  },
+  "deck:Phelia, Exuberant Shepherd": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/40/phelia-exuberant-shepherd?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "478",
+    "english": {
+      "name": "Phelia, Exuberant Shepherd",
+      "typeLine": "Legendary Creature — Dog",
+      "text": "Flash\nWhenever Phelia attacks, exile up to one other target nonland permanent. At the beginning of the next end step, return that card to the battlefield under its owner's control. If it entered under your control, put a +1/+1 counter on Phelia."
+    },
+    "zh": {
+      "name": "亢奋牧犬费利亚",
+      "typeLine": "传奇生物 — 狗",
+      "text": "闪现\n每当亢奋牧犬费利亚攻击时，放逐至多另一个目标非地永久物。在下一个结束步骤开始时，将该牌在其拥有者的操控下移回战场。如果它是在你的操控下进战场，则在费利亚上放置一个+1/+1指示物。"
+    }
+  },
+  "deck:Prismatic Ending": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/25/prismatic-ending?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "384",
+    "english": {
+      "name": "Prismatic Ending",
+      "typeLine": "Sorcery",
+      "text": "Converge — Exile target nonland permanent if its mana value is less than or equal to the number of colors of mana spent to cast this spell."
+    },
+    "zh": {
+      "name": "虹彩终局",
+      "typeLine": "法术",
+      "text": "聚辉～如果目标非地永久物的法术力值等于或小于施放此咒语时用来支付费用的法术力颜色数量，则放逐该非地永久物。"
+    }
+  },
+  "deck:Scalding Tarn": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/254/scalding-tarn?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "439",
+    "english": {
+      "name": "Scalding Tarn",
+      "typeLine": "Land",
+      "text": "{T}, Pay 1 life, Sacrifice this land: Search your library for an Island or Mountain card, put it onto the battlefield, then shuffle."
+    },
+    "zh": {
+      "name": "沸腾山湖",
+      "typeLine": "地",
+      "text": "{T}，支付1点生命，牺牲沸腾山湖：从你的牌库中搜寻一张海岛或山脉牌，将之放进战场，然后洗牌。"
+    }
+  },
+  "deck:Snapcaster Mage": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/inr/478/snapcaster-mage?utm_source=api",
+    "sourceSet": "mm3",
+    "sourceCollectorNumber": "50",
+    "english": {
+      "name": "Snapcaster Mage",
+      "typeLine": "Creature — Human Wizard",
+      "text": "Flash\nWhen this creature enters, target instant or sorcery card in your graveyard gains flashback until end of turn. The flashback cost is equal to its mana cost. (You may cast that card from your graveyard for its flashback cost. Then exile it.)"
+    },
+    "zh": {
+      "name": "迅咒法师",
+      "typeLine": "生物～人类／法术师",
+      "text": "闪现\n当迅咒法师进战场时，目标在你坟墓场中的瞬间或法术牌获得返照异能直到回合结束。其返照费用等同于该牌的法术力费用。（你可以从你的坟墓场施放该牌，并支付其返照费用，然后将它放逐。）"
+    }
+  },
+  "deck:Solitude": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/32/solitude?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "307",
+    "english": {
+      "name": "Solitude",
+      "typeLine": "Creature — Elemental Incarnation",
+      "text": "Flash\nLifelink\nWhen this creature enters, exile up to one other target creature. That creature's controller gains life equal to its power.\nEvoke—Exile a white card from your hand."
+    },
+    "zh": {
+      "name": "幽寂",
+      "typeLine": "生物 ～元素／化身",
+      "text": "闪现\n系命\n当幽寂进战场时，放逐至多另一个目标生物。该生物的操控者获得等同于其力量的生命。\n呼魂～从你手上放逐一张白色牌。"
+    }
+  },
+  "deck:Steam Vents": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/ecl/267/steam-vents?utm_source=api",
+    "sourceSet": "rvr",
+    "sourceCollectorNumber": "412",
+    "english": {
+      "name": "Steam Vents",
+      "typeLine": "Land — Island Mountain",
+      "text": "({T}: Add {U} or {R}.)\nAs this land enters, you may pay 2 life. If you don't, it enters tapped."
+    },
+    "zh": {
+      "name": "蒸气喷发口",
+      "typeLine": "地 — 海岛／山脉",
+      "text": "于蒸气喷发口进战场时，你可以支付2点生命。如果你未如此作，则蒸气喷发口须横置进战场。"
+    }
+  },
+  "deck:Subtlety": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh2/67/subtlety?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "309",
+    "english": {
+      "name": "Subtlety",
+      "typeLine": "Creature — Elemental Incarnation",
+      "text": "Flash\nFlying\nWhen this creature enters, choose up to one target creature spell or planeswalker spell. Its owner puts it on their choice of the top or bottom of their library.\nEvoke—Exile a blue card from your hand."
+    },
+    "zh": {
+      "name": "锐敏",
+      "typeLine": "生物 ～元素／化身",
+      "text": "闪现\n飞行\n当锐敏进战场时，选择至多一个目标生物咒语或鹏洛客咒语。该咒语的拥有者将它置于其牌库顶或牌库底。\n呼魂～从你手上放逐一张蓝色牌。"
+    }
+  },
+  "deck:Supreme Verdict": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/clu/211/supreme-verdict?utm_source=api",
+    "sourceSet": "rvr",
+    "sourceCollectorNumber": "461",
+    "english": {
+      "name": "Supreme Verdict",
+      "typeLine": "Sorcery",
+      "text": "This spell can't be countered.\nDestroy all creatures."
+    },
+    "zh": {
+      "name": "最高裁决",
+      "typeLine": "法术",
+      "text": "此咒语不能被反击。\n消灭所有生物。"
+    }
+  },
+  "deck:Teferi, Time Raveler": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/rvr/232/teferi-time-raveler?utm_source=api",
+    "sourceSet": "rvr",
+    "sourceCollectorNumber": "232",
+    "english": {
+      "name": "Teferi, Time Raveler",
+      "typeLine": "Legendary Planeswalker — Teferi",
+      "text": "Each opponent can cast spells only any time they could cast a sorcery.\n+1: Until your next turn, you may cast sorcery spells as though they had flash.\n−3: Return up to one target artifact, creature, or enchantment to its owner's hand. Draw a card."
+    },
+    "zh": {
+      "name": "理时泰菲力",
+      "typeLine": "传奇鹏洛客 — 泰菲力",
+      "text": "对手只可以于其能施放法术的时机下施放咒语。\n+1：直到你的下一个回合，你可以将法术咒语视同具有闪现异能地来施放。\n−3：将至多一个目标神器，生物或结界移回其拥有者的手上。抓一张牌。"
+    }
+  },
+  "deck:Thundering Falls": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mkm/269/thundering-falls?utm_source=api",
+    "sourceSet": "mkm",
+    "sourceCollectorNumber": "331",
+    "english": {
+      "name": "Thundering Falls",
+      "typeLine": "Land — Island Mountain",
+      "text": "({T}: Add {U} or {R}.)\nThis land enters tapped.\nWhen this land enters, surveil 1. (Look at the top card of your library. You may put it into your graveyard.)"
+    },
+    "zh": {
+      "name": "雷鸣瀑布",
+      "typeLine": "地 — 海岛／山脉",
+      "text": "雷鸣瀑布须横置进战场。\n当雷鸣瀑布进战场时，刺探1。"
+    }
+  },
+  "deck:Aether Spellbomb": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/jmp/456/aether-spellbomb?utm_source=api",
+    "sourceSet": "j22",
+    "sourceCollectorNumber": "752",
+    "english": {
+      "name": "Aether Spellbomb",
+      "typeLine": "Artifact",
+      "text": "{U}, Sacrifice this artifact: Return target creature to its owner's hand.\n{1}, Sacrifice this artifact: Draw a card."
+    },
+    "zh": {
+      "name": "乙太咒击弹",
+      "typeLine": "神器",
+      "text": "{U}，牺牲乙太咒击弹：将目标生物移回其拥有者手上。\n{1}，牺牲乙太咒击弹：抓一张牌。"
+    }
+  },
+  "deck:Claws of Gix": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/tsb/107/claws-of-gix?utm_source=api",
+    "sourceSet": "tsb",
+    "sourceCollectorNumber": "107",
+    "english": {
+      "name": "Claws of Gix",
+      "typeLine": "Artifact",
+      "text": "{1}, Sacrifice a permanent: You gain 1 life."
+    },
+    "zh": {
+      "name": "基克斯之爪",
+      "typeLine": "神器",
+      "text": "{1}，牺牲一个永久物：你获得1点生命。"
+    }
+  },
+  "deck:Damping Sphere": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/dmr/219/damping-sphere?utm_source=api",
+    "sourceSet": "dmr",
+    "sourceCollectorNumber": "377",
+    "english": {
+      "name": "Damping Sphere",
+      "typeLine": "Artifact",
+      "text": "If a land is tapped for two or more mana, it produces {C} instead of any other type and amount.\nEach spell a player casts costs {1} more to cast for each other spell that player has cast this turn."
+    },
+    "zh": {
+      "name": "滞阻法球",
+      "typeLine": "神器",
+      "text": "如果横置某个地以产生两点或更多法术力，则它改为产生{C}，而非其他类别和数量。\n牌手施放的咒语增加若干费用来施放，其数量为「该牌手本回合每施放过一个其他咒语，便需增加{1}」。"
+    }
+  },
+  "deck:Emry, Lurker of the Loch": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/eoc/71/emry-lurker-of-the-loch?utm_source=api",
+    "sourceSet": "mul",
+    "sourceCollectorNumber": "9",
+    "english": {
+      "name": "Emry, Lurker of the Loch",
+      "typeLine": "Legendary Creature — Merfolk Wizard",
+      "text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nWhen Emry enters, mill four cards.\n{T}: Choose target artifact card in your graveyard. You may cast that card this turn. (You still pay its costs. Timing rules still apply.)"
+    },
+    "zh": {
+      "name": "深湖潜妖艾莉",
+      "typeLine": "传奇生物 ～人鱼／法术师",
+      "text": "你每操控一个神器，此咒语便减少{1}来施放。\n当深湖潜妖艾莉进战场时，磨四张牌。\n{T}：选择目标在你坟墓场中的神器牌。本回合中，你可以施放该牌。（你依旧要支付其费用，且仍须遵守施放时机规则。）"
+    }
+  },
+  "deck:Fiery Islet": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh1/238/fiery-islet?utm_source=api",
+    "sourceSet": "acr",
+    "sourceCollectorNumber": "112",
+    "english": {
+      "name": "Fiery Islet",
+      "typeLine": "Land",
+      "text": "{T}, Pay 1 life: Add {U} or {R}.\n{1}, {T}, Sacrifice this land: Draw a card."
+    },
+    "zh": {
+      "name": "炽火孤岛",
+      "typeLine": "地",
+      "text": "{T}，支付1点生命：加{U}或{R}。\n{1}，{T}，牺牲炽火孤岛：抓一张牌。"
+    }
+  },
+  "deck:Force of Negation": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2x2/50/force-of-negation?utm_source=api",
+    "sourceSet": "2x2",
+    "sourceCollectorNumber": "429",
+    "english": {
+      "name": "Force of Negation",
+      "typeLine": "Instant",
+      "text": "If it's not your turn, you may exile a blue card from your hand rather than pay this spell's mana cost.\nCounter target noncreature spell. If that spell is countered this way, exile it instead of putting it into its owner's graveyard."
+    },
+    "zh": {
+      "name": "否认之力",
+      "typeLine": "瞬间",
+      "text": "如果当前不是你的回合，则你可以从你手上放逐一张蓝色牌，而不支付此咒语的法术力费用。\n反击目标非生物咒语。如果以此法反击该咒语，则改为将它放逐，而非置入其拥有者的坟墓场。"
+    }
+  },
+  "deck:Kappa Cannoneer": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/eoc/74/kappa-cannoneer?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "401",
+    "english": {
+      "name": "Kappa Cannoneer",
+      "typeLine": "Artifact Creature — Turtle Warrior",
+      "text": "Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)\nWard {4}\nWhenever this creature or another artifact you control enters, put a +1/+1 counter on this creature. It can't be blocked this turn."
+    },
+    "zh": {
+      "name": "驮炮河童",
+      "typeLine": "神器生物 — 龟／战士",
+      "text": "拼造\n守护{4}\n每当驮炮河童或另一个神器在你的操控下进战场时，在驮炮河童上放置一个+1/+1指示物，且它本回合不能被阻挡。"
+    }
+  },
+  "deck:Metallic Rebuke": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2xm/59/metallic-rebuke?utm_source=api",
+    "sourceSet": "2xm",
+    "sourceCollectorNumber": "59",
+    "english": {
+      "name": "Metallic Rebuke",
+      "typeLine": "Instant",
+      "text": "Improvise (Your artifacts can help cast this spell. Each artifact you tap after you're done activating mana abilities pays for {1}.)\nCounter target spell unless its controller pays {3}."
+    },
+    "zh": {
+      "name": "聚金拒斥",
+      "typeLine": "瞬间",
+      "text": "拼造（此咒语能用你的神器来协助施放。你起动完法术力异能之后每横置一个神器，就能为此咒语支付{1}。）\n除非目标咒语的操控者支付{3}，否则反击之。"
+    }
+  },
+  "deck:Mishra's Bauble": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2xm/274/mishras-bauble?utm_source=api",
+    "sourceSet": "brr",
+    "sourceCollectorNumber": "97",
+    "english": {
+      "name": "Mishra's Bauble",
+      "typeLine": "Artifact",
+      "text": "{T}, Sacrifice this artifact: Look at the top card of target player's library. Draw a card at the beginning of the next turn's upkeep."
+    },
+    "zh": {
+      "name": "米斯拉的饰品",
+      "typeLine": "神器",
+      "text": "{T}，牺牲米斯拉的饰品：检视目标牌手的牌库顶牌。在下一个回合维持开始时，抓一张牌。"
+    }
+  },
+  "deck:Mox Opal": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2xm/275/mox-opal?utm_source=api",
+    "sourceSet": "2xm",
+    "sourceCollectorNumber": "275",
+    "english": {
+      "name": "Mox Opal",
+      "typeLine": "Legendary Artifact",
+      "text": "Metalcraft — {T}: Add one mana of any color. Activate only if you control three or more artifacts."
+    },
+    "zh": {
+      "name": "蛋白玛珂",
+      "typeLine": "传奇神器",
+      "text": "金技～{T}：加一点任意颜色的法术力。只能于你操控三个或更多神器时起动此异能。"
+    }
+  },
+  "deck:Pinnacle Emissary": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/eoe/223/pinnacle-emissary?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Pinnacle Emissary",
+      "typeLine": "Artifact Creature — Robot",
+      "text": "Whenever you cast an artifact spell, create a 1/1 colorless Drone artifact creature token with flying and \"This token can block only creatures with flying.\"\nWarp {U/R} (You may cast this card from your hand for its warp cost. Exile this creature at the beginning of the next end step, then you may cast it from exile on a later turn.)"
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Pithing Needle": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2x2/312/pithing-needle?utm_source=api",
+    "sourceSet": "rvr",
+    "sourceCollectorNumber": "463",
+    "english": {
+      "name": "Pithing Needle",
+      "typeLine": "Artifact",
+      "text": "As this artifact enters, choose a card name.\nActivated abilities of sources with the chosen name can't be activated unless they're mana abilities."
+    },
+    "zh": {
+      "name": "穿髓金针",
+      "typeLine": "神器",
+      "text": "于穿髓金针进战场时，选择一个牌名。\n除了法术力异能之外，具有该名称之来源的起动式异能都不能起动。"
+    }
+  },
+  "deck:Preordain": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/tdc/161/preordain?utm_source=api",
+    "sourceSet": "otc",
+    "sourceCollectorNumber": "107",
+    "english": {
+      "name": "Preordain",
+      "typeLine": "Sorcery",
+      "text": "Scry 2, then draw a card. (To scry 2, look at the top two cards of your library, then put any number of them on the bottom and the rest on top in any order.)"
+    },
+    "zh": {
+      "name": "注定",
+      "typeLine": "法术",
+      "text": "占卜2，然后抓一张牌。（占卜2的流程是检视你牌库顶的两张牌，然后将其中任意数量的牌以任意顺序置于你牌库底，其余则以任意顺序置于你牌库顶。）"
+    }
+  },
+  "deck:Shadowspear": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/thb/236/shadowspear?utm_source=api",
+    "sourceSet": "thb",
+    "sourceCollectorNumber": "236",
+    "english": {
+      "name": "Shadowspear",
+      "typeLine": "Legendary Artifact — Equipment",
+      "text": "Equipped creature gets +1/+1 and has trample and lifelink.\n{1}: Permanents your opponents control lose hexproof and indestructible until end of turn.\nEquip {2}"
+    },
+    "zh": {
+      "name": "蔽影矛",
+      "typeLine": "传奇神器 ～武具",
+      "text": "佩带此武具的生物得+1/+1且具有践踏与系命异能。\n{1}：由对手操控的永久物失去辟邪与不灭异能直到回合结束。\n佩带{2}"
+    }
+  },
+  "deck:Shivan Reef": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/soc/404/shivan-reef?utm_source=api",
+    "sourceSet": "otc",
+    "sourceCollectorNumber": "320",
+    "english": {
+      "name": "Shivan Reef",
+      "typeLine": "Land",
+      "text": "{T}: Add {C}.\n{T}: Add {U} or {R}. This land deals 1 damage to you."
+    },
+    "zh": {
+      "name": "西瓦暗礁",
+      "typeLine": "地",
+      "text": "{T}：加{C}。\n{T}：加{U}或{R}。西瓦暗礁对你造成1点伤害。"
+    }
+  },
+  "deck:Sink into Stupor": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/241/sink-into-stupor-soporific-springs?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "241",
+    "english": {
+      "name": "Sink into Stupor // Soporific Springs",
+      "typeLine": "Sink into Stupor\nInstant\n//\nSoporific Springs\nLand",
+      "text": "Sink into Stupor\nReturn target spell or nonland permanent an opponent controls to its owner's hand.\n//\nSoporific Springs\nAs this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}."
+    },
+    "zh": {
+      "name": "渐入迷眠\n//\n昏眠喷泉",
+      "typeLine": "渐入迷眠\n瞬间\n//\n昏眠喷泉\n地",
+      "text": "渐入迷眠\n将目标由对手操控的咒语或非地永久物移回其拥有者手上。\n地\n{T}：加{U}。\n//\n昏眠喷泉\n于昏眠喷泉进战场时，你可以支付3点生命。如果你未如此作，则它须横置进战场。\n{T}：加{U}。\n瞬间\n{1}{U}{U}"
+    }
+  },
+  "deck:Sink into Stupor // Soporific Springs": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/241/sink-into-stupor-soporific-springs?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "241",
+    "english": {
+      "name": "Sink into Stupor // Soporific Springs",
+      "typeLine": "Sink into Stupor\nInstant\n//\nSoporific Springs\nLand",
+      "text": "Sink into Stupor\nReturn target spell or nonland permanent an opponent controls to its owner's hand.\n//\nSoporific Springs\nAs this land enters, you may pay 3 life. If you don't, it enters tapped.\n{T}: Add {U}."
+    },
+    "zh": {
+      "name": "渐入迷眠\n//\n昏眠喷泉",
+      "typeLine": "渐入迷眠\n瞬间\n//\n昏眠喷泉\n地",
+      "text": "渐入迷眠\n将目标由对手操控的咒语或非地永久物移回其拥有者手上。\n地\n{T}：加{U}。\n//\n昏眠喷泉\n于昏眠喷泉进战场时，你可以支付3点生命。如果你未如此作，则它须横置进战场。\n{T}：加{U}。\n瞬间\n{1}{U}{U}"
+    }
+  },
+  "deck:Soul-Guide Lantern": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/eoc/143/soul-guide-lantern?utm_source=api",
+    "sourceSet": "woe",
+    "sourceCollectorNumber": "251",
+    "english": {
+      "name": "Soul-Guide Lantern",
+      "typeLine": "Artifact",
+      "text": "When this artifact enters, exile target card from a graveyard.\n{T}, Sacrifice this artifact: Exile each opponent's graveyard.\n{1}, {T}, Sacrifice this artifact: Draw a card."
+    },
+    "zh": {
+      "name": "导灵明灯",
+      "typeLine": "神器",
+      "text": "当导灵明灯进战场时，将目标牌从坟墓场放逐。\n{T}，牺牲导灵明灯：放逐每位对手的坟墓场。\n{1}，{T}，牺牲导灵明灯：抓一张牌。"
+    }
+  },
+  "deck:Spirebluff Canal": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/otj/270/spirebluff-canal?utm_source=api",
+    "sourceSet": "otj",
+    "sourceCollectorNumber": "304",
+    "english": {
+      "name": "Spirebluff Canal",
+      "typeLine": "Land",
+      "text": "This land enters tapped unless you control two or fewer other lands.\n{T}: Add {U} or {R}."
+    },
+    "zh": {
+      "name": "尖塔崖天渠",
+      "typeLine": "地",
+      "text": "除非你操控两个或更少其他地，否则尖塔崖天渠须横置进战场。\n{T}：加{U}或{R}。"
+    }
+  },
+  "deck:Strix Serenade": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/mh3/71/strix-serenade?utm_source=api",
+    "sourceSet": "mh3",
+    "sourceCollectorNumber": "327",
+    "english": {
+      "name": "Strix Serenade",
+      "typeLine": "Instant",
+      "text": "Counter target artifact, creature, or planeswalker spell. Its controller creates a 2/2 blue Bird creature token with flying."
+    },
+    "zh": {
+      "name": "猛枭夜曲",
+      "typeLine": "瞬间",
+      "text": "反击目标神器，生物或鹏洛客咒语。其操控者派出一个2/2蓝色，具飞行异能的鸟衍生生物。"
+    }
+  },
+  "deck:Swan Song": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/eoc/46/swan-song?utm_source=api",
+    "sourceSet": "c16",
+    "sourceCollectorNumber": "98",
+    "english": {
+      "name": "Swan Song",
+      "typeLine": "Instant",
+      "text": "Counter target enchantment, instant, or sorcery spell. Its controller creates a 2/2 blue Bird creature token with flying."
+    },
+    "zh": {
+      "name": "天鹅绝唱",
+      "typeLine": "瞬间",
+      "text": "反击目标结界，瞬间或法术咒语。其操控者派出一个2/2蓝色，具飞行异能的鸟衍生生物。"
+    }
+  },
+  "deck:Thought Monitor": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/eoc/79/thought-monitor?utm_source=api",
+    "sourceSet": "mh2",
+    "sourceCollectorNumber": "341",
+    "english": {
+      "name": "Thought Monitor",
+      "typeLine": "Artifact Creature — Construct",
+      "text": "Affinity for artifacts (This spell costs {1} less to cast for each artifact you control.)\nFlying\nWhen this creature enters, draw two cards."
+    },
+    "zh": {
+      "name": "思绪监卫",
+      "typeLine": "神器生物 ～组构体",
+      "text": "神器共鸣\n飞行\n当思绪监卫进战场时，抓两张牌。"
+    }
+  },
+  "deck:Tormod's Crypt": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/dmr/235/tormods-crypt?utm_source=api",
+    "sourceSet": "dmr",
+    "sourceCollectorNumber": "388",
+    "english": {
+      "name": "Tormod's Crypt",
+      "typeLine": "Artifact",
+      "text": "{T}, Sacrifice this artifact: Exile target player's graveyard."
+    },
+    "zh": {
+      "name": "托玛墓穴",
+      "typeLine": "神器",
+      "text": "{T}，牺牲托玛墓穴：放逐目标牌手的坟墓场。"
+    }
+  },
+  "deck:Treasure Vault": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/afr/261/treasure-vault?utm_source=api",
+    "sourceSet": "pip",
+    "sourceCollectorNumber": "526",
+    "english": {
+      "name": "Treasure Vault",
+      "typeLine": "Artifact Land",
+      "text": "{T}: Add {C}.\n{X}{X}, {T}, Sacrifice this land: Create X Treasure tokens."
+    },
+    "zh": {
+      "name": "宝窖",
+      "typeLine": "神器地",
+      "text": "{T}：加{C}。\n{X}{X}，{T}，牺牲宝窖：派出X个珍宝衍生物。"
+    }
+  },
+  "deck:Weapons Manufacturing": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/eoe/168/weapons-manufacturing?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Weapons Manufacturing",
+      "typeLine": "Enchantment",
+      "text": "Whenever a nontoken artifact you control enters, create a colorless artifact token named Munitions with \"When this token leaves the battlefield, it deals 2 damage to any target.\""
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "deck:Welding Jar": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/2xm/307/welding-jar?utm_source=api",
+    "sourceSet": "2xm",
+    "sourceCollectorNumber": "307",
+    "english": {
+      "name": "Welding Jar",
+      "typeLine": "Artifact",
+      "text": "Sacrifice this artifact: Regenerate target artifact."
+    },
+    "zh": {
+      "name": "焊熔坛",
+      "typeLine": "神器",
+      "text": "牺牲焊熔坛：重生目标神器。"
+    }
+  },
+  "deck:Whipflare": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "candidate",
+    "missingReason": "",
+    "lang": "zhs",
+    "scryfallUri": "https://scryfall.com/card/cm2/130/whipflare?utm_source=api",
+    "sourceSet": "c16",
+    "sourceCollectorNumber": "140",
+    "english": {
+      "name": "Whipflare",
+      "typeLine": "Sorcery",
+      "text": "Whipflare deals 2 damage to each nonartifact creature."
+    },
+    "zh": {
+      "name": "鞭扫火光",
+      "typeLine": "法术",
+      "text": "鞭扫火光对每个非神器的生物各造成2点伤害。"
+    }
+  },
+  "token:Cat": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/tdmr/3/cat?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Cat",
+      "typeLine": "Token Creature — Cat",
+      "text": ""
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:City's Blessing": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/f18/2/citys-blessing-elemental?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "City's Blessing // Elemental",
+      "typeLine": "City's Blessing\nCard\n//\nElemental\nToken Creature — Elemental",
+      "text": "City's Blessing\n//\nElemental\nAt the beginning of your upkeep, sacrifice this creature and return target card named Rekindling Phoenix from your graveyard to the battlefield. It gains haste until end of turn."
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:Construct": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/tkld/2/construct?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Construct",
+      "typeLine": "Token Artifact Creature — Construct",
+      "text": ""
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:Copy": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/tsos/1/copy?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Copy",
+      "typeLine": "Token",
+      "text": "(This token can be used to represent a token that's a copy of a permanent.)"
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:Drone": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/teoe/3/drone?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Drone",
+      "typeLine": "Token Artifact Creature — Drone",
+      "text": "Flying\nThis token can block only creatures with flying."
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:Goblin Shaman": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/tneo/8/goblin-shaman?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Goblin Shaman",
+      "typeLine": "Token Creature — Goblin Shaman",
+      "text": "Whenever this creature attacks, create a Treasure token."
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:Munitions": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/teoe/9/munitions?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Munitions",
+      "typeLine": "Token Artifact",
+      "text": "When this token leaves the battlefield, it deals 2 damage to any target."
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:Treasure": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/f17/11/dinosaur-treasure?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Dinosaur // Treasure",
+      "typeLine": "Dinosaur\nToken Creature — Dinosaur\n//\nTreasure\nToken Artifact — Treasure",
+      "text": "Dinosaur\nTrample\n//\nTreasure\n{T}, Sacrifice this artifact: Add one mana of any color."
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  },
+  "token:Warrior": {
+    "source": "scryfall",
+    "fetchedAt": "2026-05-09T08:58:09.655Z",
+    "status": "missing",
+    "missingReason": "No zhs/zht print found on Scryfall",
+    "lang": "",
+    "scryfallUri": "https://scryfall.com/card/tclb/32/warrior?utm_source=api",
+    "sourceSet": "",
+    "sourceCollectorNumber": "",
+    "english": {
+      "name": "Warrior",
+      "typeLine": "Token Creature — Warrior",
+      "text": ""
+    },
+    "zh": {
+      "name": "",
+      "typeLine": "",
+      "text": ""
+    }
+  }
+}
