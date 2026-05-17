@@ -128,6 +128,62 @@
               </div>
             </div>
           </div>
+
+          <div class="ai-block">
+            <div class="ai-head">
+              <div>
+                <h3>AI 问卡效</h3>
+                <p id="ai-card-context" class="hint">未引用卡牌。</p>
+              </div>
+              <div class="ai-head-actions">
+                <button type="button" id="ai-add-card-btn" class="compact">引用当前卡</button>
+                <button type="button" id="ai-clear-refs-btn" class="secondary compact">清空引用</button>
+                <button type="button" id="ai-clear-btn" class="secondary compact">清空对话</button>
+              </div>
+            </div>
+            <div id="ai-reference-list" class="ai-reference-list"></div>
+
+            <details class="ai-settings">
+              <summary>接口设置</summary>
+              <div class="ai-settings-grid">
+                <label for="ai-base-url">Base URL</label>
+                <input id="ai-base-url" type="url" placeholder="https://api.openai.com/v1" />
+                <label for="ai-model">模型</label>
+                <input id="ai-model" type="text" placeholder="gpt-4o-mini" />
+                <label for="ai-api-key">API Key</label>
+                <input id="ai-api-key" type="password" autocomplete="off" placeholder="sk-..." />
+                <label for="ai-web-mode">联网方式</label>
+                <select id="ai-web-mode">
+                  <option value="builtin">模型内置联网</option>
+                  <option value="external">外接搜索 / Tavily</option>
+                  <option value="off">关闭联网</option>
+                </select>
+                <label for="ai-search-base-url">搜索 Base URL</label>
+                <input id="ai-search-base-url" type="url" placeholder="https://api.tavily.com/search" />
+                <label for="ai-search-api-key">搜索 API Key</label>
+                <input id="ai-search-api-key" type="password" autocomplete="off" placeholder="tvly-..." />
+                <label for="ai-search-max-results">搜索结果数</label>
+                <input id="ai-search-max-results" type="number" min="1" max="10" step="1" />
+              </div>
+              <label class="inline-check">
+                <input id="ai-save-key" type="checkbox" />
+                <span>保存 LLM API Key 到本机浏览器</span>
+              </label>
+              <label class="inline-check">
+                <input id="ai-save-search-key" type="checkbox" />
+                <span>保存搜索 API Key 到本机浏览器</span>
+              </label>
+              <p class="hint">使用 OpenAI-compatible Chat Completions：POST /chat/completions。模型内置联网由 LLM 网关处理；外接搜索会先调用 Tavily-compatible 搜索接口，再把结果发给模型。</p>
+            </details>
+
+            <div id="ai-messages" class="ai-messages" aria-live="polite"></div>
+            <label for="ai-question">问题</label>
+            <textarea id="ai-question" rows="4" placeholder="例如：堆叠和优先权怎么处理？这些牌怎么互动？触发顺序是什么？"></textarea>
+            <div class="ai-actions">
+              <button type="button" id="ai-ask-btn">询问 AI</button>
+              <span id="ai-status" class="hint"></span>
+            </div>
+          </div>
         </div>
       </div>
 

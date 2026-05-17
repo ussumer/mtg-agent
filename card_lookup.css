@@ -363,6 +363,138 @@ button.compact {
   line-height: 1.5;
 }
 
+.ai-block {
+  display: grid;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.ai-head,
+.ai-actions,
+.inline-check {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ai-head {
+  justify-content: space-between;
+}
+
+.ai-head-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.ai-head-actions button {
+  margin-top: 0;
+}
+
+.ai-reference-list {
+  display: grid;
+  gap: 8px;
+}
+
+.ai-reference-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f7f9fb;
+}
+
+.ai-reference-item span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.ai-reference-item button {
+  margin-top: 0;
+  flex: 0 0 auto;
+}
+
+.ai-settings {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 10px 12px;
+  background: #fbfcfd;
+}
+
+.ai-settings summary {
+  cursor: pointer;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.ai-settings-grid {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr);
+  gap: 8px 10px;
+  margin-top: 10px;
+  align-items: center;
+}
+
+.ai-settings-grid label,
+.inline-check {
+  margin: 0;
+}
+
+.inline-check {
+  width: fit-content;
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.inline-check input {
+  width: auto;
+}
+
+.ai-messages {
+  display: grid;
+  gap: 10px;
+  max-height: 360px;
+  overflow: auto;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #f7f9fb;
+}
+
+.ai-message {
+  display: grid;
+  gap: 6px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+}
+
+.ai-message.user {
+  border-color: rgba(15, 111, 106, 0.3);
+}
+
+.ai-message.assistant {
+  border-color: rgba(52, 73, 94, 0.25);
+}
+
+.ai-message .doc-body {
+  gap: 8px;
+}
+
+.ai-actions button {
+  margin-top: 0;
+}
+
+.ai-actions .hint {
+  margin: 0;
+}
+
 .history-panel {
   margin-top: 14px;
   padding-top: 14px;
@@ -466,6 +598,11 @@ button.compact {
   background: #eef2f5;
 }
 
+.doc-body a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}
+
 .doc-body table {
   width: 100%;
   border-collapse: collapse;
@@ -503,8 +640,17 @@ button.compact {
 
   .search-row,
   .result-grid,
-  .translation-grid {
+  .translation-grid,
+  .ai-settings-grid {
     grid-template-columns: 1fr;
+  }
+
+  .ai-head,
+  .ai-head-actions,
+  .ai-reference-item,
+  .ai-actions {
+    align-items: stretch;
+    flex-direction: column;
   }
 
   .image-wrap {
